@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Weekly MCP Competitive Update – November 27, 2026 to December 4, 2026</title>
+  </head>
+  <body style="margin:0;padding:0;background:#f4f5f7;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;color:#1f2937;line-height:1.5;">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#f4f5f7;">
+      <tr>
+        <td align="center" style="padding:24px 12px;">
+          <table role="presentation" width="640" cellpadding="0" cellspacing="0" border="0" style="max-width:640px;width:100%;background:#ffffff;border:1px solid #e5e7eb;border-radius:8px;overflow:hidden;">
+            <tr>
+              <td style="background:#0f172a;padding:20px 24px;color:#ffffff;">
+                <div style="font-size:12px;letter-spacing:0.08em;text-transform:uppercase;color:#94a3b8;">Weekly MCP Competitive Update</div>
+                <div style="font-size:18px;font-weight:600;margin-top:4px;">November 27, 2026 &mdash; December 4, 2026</div>
+              </td>
+            </tr>
+
+            <tr>
+              <td style="padding:24px;">
+                <p style="margin:0 0 16px 0;">Hi Mark,</p>
+                <p style="margin:0 0 16px 0;">Here is this week's concise MCP competitive intelligence update.</p>
+
+                <h2 style="margin:24px 0 8px 0;font-size:16px;color:#0f172a;border-bottom:1px solid #e5e7eb;padding-bottom:6px;">1. Executive Summary</h2>
+                <ul style="margin:0 0 0 0;padding-left:20px;">
+                  <li style="margin-bottom:6px;">Inriver formally rebranded this month's product release as the &ldquo;Winter 2026 Release&rdquo; (Dec 2 blog + GlobeNewswire press release) and disclosed its MCP footprint is now <strong>five servers</strong>, with three new ones &mdash; Knowledge Base, Remoting, and Inriver Integration Framework &mdash; aimed at AI coding tools (Claude, ChatGPT, VS Code) for partners building extensions and integrations.</li>
+                  <li style="margin-bottom:6px;">Reltio delivered its Dec 2 Community Show &ldquo;Autonomous agents in action&rdquo; (Girish Kalburgi) with a Dec 3 recap that introduces a concrete agent-maturity model (&ldquo;Crawl / Walk / Jog / Run&rdquo;), confirms Match Resolver Agent dry-run mode, and extends Long Running Tasks to custom agents via an automatic eligibility check.</li>
+                  <li style="margin-bottom:6px;">Informatica's Dec 1 Tech Tuesday &ldquo;Context and Trust in Any UI&rdquo; shows Informatica MCP grounding AI answers inside Snowflake Cortex Code, Databricks Genie, and Claude Desktop &mdash; framing MCP as context delivered into the user's existing native UI, not a new catalog to open.</li>
+                  <li style="margin-bottom:6px;">Akeneo opened its 2027 narrative with a Dec 3 blog and a Dec 2 Retail Bulletin op-ed by Justin Thomas (VP EMEA North): &ldquo;AI Slop Trap,&rdquo; a velocity / comprehensiveness / trust readiness triad, and &ldquo;governance as a growth strategy&rdquo; &mdash; MCP-adjacent governance framing.</li>
+                  <li style="margin-bottom:0;">Pimcore shipped v2026.3.8 on Dec 1 with three more GHSA security patches (Twig image adapter sandbox file read/write, static page storage key, thumbnail path confinement); no Agent Bundle or MCP feature changes, continuing the MCP-adjacent security-hygiene cadence of v2026.3.7.</li>
+                </ul>
+
+                <h2 style="margin:28px 0 8px 0;font-size:16px;color:#0f172a;border-bottom:1px solid #e5e7eb;padding-bottom:6px;">2. Key Updates This Week</h2>
+
+                <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin:12px 0;border:1px solid #e5e7eb;border-radius:6px;background:#fafafa;">
+                  <tr>
+                    <td style="padding:14px 16px;">
+                      <div style="font-weight:600;color:#0f172a;">Inriver <span style="display:inline-block;margin-left:8px;font-size:11px;font-weight:600;color:#065f46;background:#d1fae5;padding:2px 8px;border-radius:999px;text-transform:uppercase;letter-spacing:0.04em;">New</span></div>
+                      <p style="margin:8px 0 6px 0;"><strong>Summary:</strong> The Dec 2 &ldquo;Winter 2026 Release&rdquo; blog and GlobeNewswire press release formalise and rebrand the November product release. The explicit new disclosure: Inriver's <strong>MCP offering now includes five servers</strong> &mdash; the new Knowledge Base, Remoting, and Inriver Integration Framework servers join the existing REST Query and REST Code Writer. The three new servers target AI coding tools (Claude, ChatGPT, VS Code) to let developers pull Inriver product knowledge, API guidance and implementation patterns directly into their build process for extensions, integrations, applications and edit templates. Nov 28&ndash;29 release notes also confirm fields written by Workflow expert agents (like Review Agent) now show &ldquo;Inspire&rdquo; as the saving user rather than &ldquo;system,&rdquo; so AI-written values can be told apart from system-made changes.</p>
+                      <p style="margin:0 0 6px 0;"><strong>Why it matters:</strong> First competitor in the tracked set to expand its MCP surface explicitly into developer tooling for partners and SIs &mdash; not just data access for agents. Combined with the earlier Review Agent, Inriver is the clearest working example of MCP + governed workflows + traceable AI authorship in one PIM, which Stibo's MCP positioning should decide whether to match.</p>
+                      <div style="margin-top:6px;font-size:13px;color:#475569;">
+                        <strong>Source:</strong>
+                        <ul style="margin:4px 0 0 0;padding-left:18px;">
+                          <li><a href="https://www.inriver.com/resources/blog/inriver-winter-2026-release/" style="color:#2563eb;text-decoration:none;">Winter 2026 Release: From AI Efficiency to Governed Orchestration (Inriver, Dec 2, 2026)</a></li>
+                          <li><a href="https://markets.businessinsider.com/news/stocks/inriver-pairs-new-ai-agents-and-orchestration-to-scale-product-content-with-governance-built-in-1036817578" style="color:#2563eb;text-decoration:none;">Inriver Pairs New AI Agents and Orchestration to Scale Product Content with Governance Built In (GlobeNewswire via Markets Insider, Dec 2, 2026)</a></li>
+                          <li><a href="https://community.inriver.com/hc/en-us/articles/32207746491036-Release-notes-Nov-28th-Nov-29th-2026" style="color:#2563eb;text-decoration:none;">Release notes: Nov 28th &ndash; Nov 29th, 2026 (Inriver Community)</a></li>
+                        </ul>
+                      </div>
+                    </td>
+                  </tr>
+                </table>
+
+                <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin:12px 0;border:1px solid #e5e7eb;border-radius:6px;background:#fafafa;">
+                  <tr>
+                    <td style="padding:14px 16px;">
+                      <div style="font-weight:600;color:#0f172a;">Reltio <span style="display:inline-block;margin-left:8px;font-size:11px;font-weight:600;color:#065f46;background:#d1fae5;padding:2px 8px;border-radius:999px;text-transform:uppercase;letter-spacing:0.04em;">New</span></div>
+                      <p style="margin:8px 0 6px 0;"><strong>Summary:</strong> Dec 2 Community Show &ldquo;Autonomous Agents in Action: What's New and What's Possible&rdquo; (Girish Kalburgi, Staff Forward Deployed Engineer) delivered. A Dec 3 recap blog by Sara Brams-Miller details: the Data Explorer agent inside the MDM Hub (zero-credit, read-only; floating / sidebar / full-screen views enabled via a JSON addition in UI Modeler); the Match Resolver Agent with a customisable playbook and a &ldquo;dry-run&rdquo; mode that lets the agent recommend actions without committing; and a new capability letting <strong>custom agents run as Long Running Tasks</strong>, gated by an automatic eligibility check (an agent fails if it doesn't process record-by-record, requires human review on every record, or lacks required tools). Kalburgi framed adoption as &ldquo;Crawl (Data Explorer) &rarr; Walk (dry-run) &rarr; Jog (recurring daily LRTs) &rarr; Run (large backlogs).&rdquo; This was the final Community Show of 2026; next show mid-January 2027.</p>
+                      <p style="margin:0 0 6px 0;"><strong>Why it matters:</strong> First maturity model in the tracked set for operationalising MCP-based autonomous agents &mdash; dry-run, scheduled LRT, eligibility gate and credit metering sit directly over the Reltio MCP server. Sets a framework Stibo buyers will likely use as a reference when evaluating MCP governance maturity.</p>
+                      <div style="margin-top:6px;font-size:13px;color:#475569;">
+                        <strong>Source:</strong>
+                        <ul style="margin:4px 0 0 0;padding-left:18px;">
+                          <li><a href="https://community.reltio.com/blogs/sara-brams-miller/2026/12/03/autonomous-agents-in-action" style="color:#2563eb;text-decoration:none;">Community Show: Autonomous agents in action: What's new and what's possible (Reltio Community blog, Dec 3, 2026)</a></li>
+                          <li><a href="https://community.reltio.com/events/event-description?CalendarEventKey=3ca32fc5-aa9e-4932-aa13-01a1839fce50&amp;CommunityKey=d172c579-9c0e-4e9f-a9bf-fdfeb2fb98ac&amp;Home=%2Fevents%2Fcalendar" style="color:#2563eb;text-decoration:none;">Community Show event page (Reltio Community, Dec 2, 2026)</a></li>
+                        </ul>
+                      </div>
+                    </td>
+                  </tr>
+                </table>
+
+                <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin:12px 0;border:1px solid #e5e7eb;border-radius:6px;background:#fafafa;">
+                  <tr>
+                    <td style="padding:14px 16px;">
+                      <div style="font-weight:600;color:#0f172a;">Informatica <span style="display:inline-block;margin-left:8px;font-size:11px;font-weight:600;color:#1e40af;background:#dbeafe;padding:2px 8px;border-radius:999px;text-transform:uppercase;letter-spacing:0.04em;">Updated</span></div>
+                      <p style="margin:8px 0 6px 0;"><strong>Summary:</strong> Dec 1 Tech Tuesday &ldquo;Context and Trust in Any UI: Augmenting Your Data and AI with Informatica MCP&rdquo; (Avanish Srivastava, Puneet Dudeja, Jeevan Yemineni) delivered. Three live demos show Informatica MCP delivering end-to-end lineage, data quality, classification/privacy and business meaning into: (1) a developer in Snowflake Cortex Code, (2) a data scientist in Databricks Genie, and (3) a business user in Claude Desktop &mdash; explicitly framed as grounding AI answers in the user's existing native UI without opening a catalog. Companion Dec 15 Tech Tuesday &ldquo;Context and Trust in Action: A Deep Dive into Governance &amp; Data Quality MCPs&rdquo; is on track.</p>
+                      <p style="margin:0 0 6px 0;"><strong>Why it matters:</strong> Extends Informatica's Three Pillars + Gov/Trust Gateway narrative from architecture slides into three concrete non-Salesforce agent UIs (Snowflake, Databricks, Anthropic). Sharpens the implicit buyer question: where should enterprise master/governed data show up natively?</p>
+                      <div style="margin-top:6px;font-size:13px;color:#475569;">
+                        <strong>Source:</strong>
+                        <ul style="margin:4px 0 0 0;padding-left:18px;">
+                          <li><a href="https://success.informatica.com/explore/tt-webinars/context-and-trust-in-any-ui--augmenting-your-data-and-ai-with-in.html" style="color:#2563eb;text-decoration:none;">Context and Trust in Any UI: Augmenting Your Data and AI with Informatica MCP (Informatica Tech Tuesdays, Dec 1, 2026)</a></li>
+                          <li><a href="https://success.informatica.com/content/dam/informatica-cxp/tech-tuesdays-calendar.pdf" style="color:#2563eb;text-decoration:none;">Tech Tuesdays Calendar &mdash; Dec 1 + Dec 15 MCP sessions (Informatica PDF)</a></li>
+                        </ul>
+                      </div>
+                    </td>
+                  </tr>
+                </table>
+
+                <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin:12px 0;border:1px solid #e5e7eb;border-radius:6px;background:#fafafa;">
+                  <tr>
+                    <td style="padding:14px 16px;">
+                      <div style="font-weight:600;color:#0f172a;">Syndigo <span style="display:inline-block;margin-left:8px;font-size:11px;font-weight:600;color:#1e40af;background:#dbeafe;padding:2px 8px;border-radius:999px;text-transform:uppercase;letter-spacing:0.04em;">Updated</span></div>
+                      <p style="margin:8px 0 6px 0;"><strong>Summary:</strong> Dec 2 live webinar &ldquo;Frontier Commerce: Solving Product Data Challenges with AI from Syndigo + Microsoft&rdquo; delivered &mdash; companion to the Nov 18 Microsoft Ignite announcement of Syndigo's write-capable MCP for Copilot. Walkthrough shows a basic product record moving from incomplete to retailer-ready via Microsoft Copilot in plain language: find / check / fix against retailer requirements without leaving Copilot, with every change reviewed and approved by the user before save; signed-in user's existing Syndigo login and permissions apply. Supporting dedicated MCP product page (syndigo.com/syndigo-mcp) documents the full assistant surface (Microsoft Copilot, Claude, ChatGPT or any MCP-compatible agent) and example prompts (lookup, create &amp; enrich, retailer-view, readiness check).</p>
+                      <p style="margin:0 0 6px 0;"><strong>Why it matters:</strong> Converts Nov 18's press-release claim into a live demo surface customers can watch. Combined with Inriver's &ldquo;agent as named author&rdquo; change and Reltio's dry-run + LRT eligibility pattern, HITL + accountable write becomes the baseline posture for MCP writes in PIM/MDM.</p>
+                      <div style="margin-top:6px;font-size:13px;color:#475569;">
+                        <strong>Source:</strong>
+                        <ul style="margin:4px 0 0 0;padding-left:18px;">
+                          <li><a href="https://syndigo.com/webinar/ai-powered-product-data-microsoft/" style="color:#2563eb;text-decoration:none;">Frontier Commerce: Solving Product Data Challenges with AI from Syndigo + Microsoft (Syndigo webinar, Dec 2, 2026)</a></li>
+                          <li><a href="https://syndigo.com/syndigo-mcp/" style="color:#2563eb;text-decoration:none;">Syndigo MCP Server product page</a></li>
+                        </ul>
+                      </div>
+                    </td>
+                  </tr>
+                </table>
+
+                <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin:12px 0;border:1px solid #e5e7eb;border-radius:6px;background:#fafafa;">
+                  <tr>
+                    <td style="padding:14px 16px;">
+                      <div style="font-weight:600;color:#0f172a;">Akeneo <span style="display:inline-block;margin-left:8px;font-size:11px;font-weight:600;color:#065f46;background:#d1fae5;padding:2px 8px;border-radius:999px;text-transform:uppercase;letter-spacing:0.04em;">New</span></div>
+                      <p style="margin:8px 0 6px 0;"><strong>Summary:</strong> Dec 3 blog &ldquo;Commerce, Rewritten: What Changes When AI Agents Do the Shopping&rdquo; (Akeneo 2027 market-trends piece) and a Dec 2 Retail Bulletin op-ed by Justin Thomas (VP EMEA North, Akeneo). Both articulate three shifts: (1) AI agents collapse the search / browse / compare / buy path &mdash; missing or thin product data risks a product being excluded before a buyer sees it; (2) product data becomes a commercial asset (&ldquo;AI Slop Trap&rdquo; when generative content is unverified); (3) teams move from re-keying to directing an agentic workforce, with governance becoming &ldquo;a growth strategy.&rdquo; Positions the Akeneo Adaptive Data Model + AI Harness as the way to keep agents operating within defined permissions, approvals and traceable workflows.</p>
+                      <p style="margin:0 0 6px 0;"><strong>Why it matters:</strong> Establishes Akeneo's 2027 go-to-market narrative on agentic commerce &mdash; velocity / comprehensiveness / trust &mdash; the frame most likely to carry into NRF 2027. MCP-adjacent (Akeneo MCP Server is the mechanism but is not called out by name in these pieces).</p>
+                      <div style="margin-top:6px;font-size:13px;color:#475569;">
+                        <strong>Source:</strong>
+                        <ul style="margin:4px 0 0 0;padding-left:18px;">
+                          <li><a href="https://www.akeneo.com/blog/market-trends-2027/" style="color:#2563eb;text-decoration:none;">Commerce, Rewritten: What Changes When AI Agents Do the Shopping (Akeneo blog, last updated Dec 3, 2026)</a></li>
+                          <li><a href="https://www.theretailbulletin.com/retail-solutions/agentic-commerce-will-expose-weak-product-data-faster-than-any-customer-02-12-2026/" style="color:#2563eb;text-decoration:none;">Agentic commerce will expose weak product data faster than any customer &mdash; Justin Thomas, Akeneo (Retail Bulletin, Dec 2, 2026)</a></li>
+                        </ul>
+                      </div>
+                    </td>
+                  </tr>
+                </table>
+
+                <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin:12px 0;border:1px solid #e5e7eb;border-radius:6px;background:#fafafa;">
+                  <tr>
+                    <td style="padding:14px 16px;">
+                      <div style="font-weight:600;color:#0f172a;">Pimcore <span style="display:inline-block;margin-left:8px;font-size:11px;font-weight:600;color:#1e40af;background:#dbeafe;padding:2px 8px;border-radius:999px;text-transform:uppercase;letter-spacing:0.04em;">Updated</span></div>
+                      <p style="margin:8px 0 6px 0;"><strong>Summary:</strong> v2026.3.8 released Dec 1, 2026 &mdash; three GHSA security patches: GHSA-856j-f7cr-r25f (sandboxed Twig image adapter enabling arbitrary local file read/write), GHSA-8gwp-9869-gxhf (static page storage key disambiguation by site for pretty URLs), GHSA-649h-p3vw-7m75 (thumbnail background-image paths confined to the public web root). No Agent Bundle or Datahub Simple REST MCP feature changes.</p>
+                      <p style="margin:0 0 6px 0;"><strong>Why it matters:</strong> MCP-adjacent. Continuation of the v2026.3.7 security-hygiene cadence on the Studio surface Pimcore's MCP exposes &mdash; part of the emerging &ldquo;MCP writes need equivalent sandbox / escaping / isolation&rdquo; bar. Agent Bundle beta + Datahub Simple REST MCP remain the functional baseline.</p>
+                      <div style="margin-top:6px;font-size:13px;color:#475569;">
+                        <strong>Source:</strong>
+                        <ul style="margin:4px 0 0 0;padding-left:18px;">
+                          <li><a href="https://github.com/pimcore/pimcore/releases/tag/v2026.3.8" style="color:#2563eb;text-decoration:none;">pimcore/pimcore v2026.3.8 release (GitHub, Dec 1, 2026)</a></li>
+                        </ul>
+                      </div>
+                    </td>
+                  </tr>
+                </table>
+
+                <h2 style="margin:28px 0 8px 0;font-size:16px;color:#0f172a;border-bottom:1px solid #e5e7eb;padding-bottom:6px;">3. Notable Patterns</h2>
+                <ul style="margin:0;padding-left:20px;">
+                  <li style="margin-bottom:6px;"><strong>MCP is moving into the user's existing native UI, not a new one.</strong> Informatica Dec 1 Tech Tuesday brings Informatica MCP into Snowflake Cortex Code, Databricks Genie and Claude Desktop; Syndigo's Dec 2 webinar brings Syndigo MCP into Microsoft Copilot; Reltio's Data Explorer agent sits inside the MDM Hub itself. Where a vendor's MCP first shows up is becoming part of the positioning, not just the fact of MCP support.</li>
+                  <li style="margin-bottom:6px;"><strong>MCP surface widening from agent data access into developer tooling.</strong> Inriver's three new MCP servers (Knowledge Base, Remoting, Inriver Integration Framework) are aimed at AI coding tools used by partners, joining Pimcore AI Guidepost's open-source reference pattern (Nov 10). MCP is becoming an IDE-side productivity surface for the implementers, not just an agent-side data surface for end users.</li>
+                  <li style="margin-bottom:0;"><strong>Agent-maturity patterns are formalising.</strong> Reltio's &ldquo;Crawl / Walk / Jog / Run&rdquo; (Dec 2) with dry-run mode and custom-agent LRT eligibility checks, Inriver's AI-author attribution on fields written by agents (Nov 28&ndash;29), and Akeneo's governance-as-growth-strategy framing (Dec 2&ndash;3) all move the conversation from &ldquo;what can the agent do?&rdquo; to &ldquo;how do we adopt it safely at scale?&rdquo;</li>
+                </ul>
+
+                <h2 style="margin:28px 0 8px 0;font-size:16px;color:#0f172a;border-bottom:1px solid #e5e7eb;padding-bottom:6px;">4. No Relevant Updates</h2>
+                <ul style="margin:0;padding-left:20px;">
+                  <li style="margin-bottom:4px;"><strong>SAP MDG</strong> &mdash; Dec 1 SAP Japan press release is a localisation of previously announced Joule Work / Joule Studio GA material and reconfirms Reltio data-product capabilities in SAP BDC are on track for Q1 2027 GA. No new MDG-specific MCP delta.</li>
+                  <li style="margin-bottom:4px;"><strong>Profisee</strong> &mdash; No new primary content this week; Profisee Anywhere for Microsoft Fabric GA still expected during December 2026.</li>
+                  <li style="margin-bottom:0;"><strong>Salsify</strong> &mdash; No net-new primary MCP/agent content after Nov 18 &ldquo;Product Data Is the Bottleneck&rdquo; research; Dec 15 &ldquo;Prep for 2027&rdquo; year-end webinar (Claudia Pereira, Randy Clough) scheduled.</li>
+                </ul>
+
+                <h2 style="margin:28px 0 8px 0;font-size:16px;color:#0f172a;border-bottom:1px solid #e5e7eb;padding-bottom:6px;">5. Suggested Follow-Up</h2>
+                <ul style="margin:0;padding-left:20px;">
+                  <li style="margin-bottom:6px;">Decide whether Stibo should expose a parallel developer-tooling MCP surface (knowledge base + integration patterns + code-writer) for implementation partners, now that Inriver has staked a claim with three dedicated servers targeted at AI coding assistants.</li>
+                  <li style="margin-bottom:6px;">Review the Informatica Dec 1 Tech Tuesday &ldquo;native UI&rdquo; pattern (MCP inside Snowflake Cortex Code, Databricks Genie, Claude Desktop) against Stibo's MCP go-to-market: in which external AI UIs should Stibo's MCP natively surface first, and with what grounding story?</li>
+                  <li style="margin-bottom:0;">Watch for the formal Profisee Anywhere GA announcement later this month; combined with Syndigo's Nov 18 MCP expansion, the Microsoft-Fabric-centred governed-MDM contest is likely to intensify through NRF 2027.</li>
+                </ul>
+
+                <p style="margin:24px 0 0 0;color:#6b7280;font-size:12px;">Automated weekly MCP competitive intelligence digest. Sources are cited inline; classifications (New / Updated) are computed against the previous baseline.</p>
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+  </body>
+</html>
