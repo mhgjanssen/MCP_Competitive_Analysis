@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Weekly MCP Competitive Update – December 4, 2026 to December 11, 2026</title>
+  </head>
+  <body style="margin:0;padding:0;background:#f4f5f7;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;color:#1f2937;line-height:1.5;">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#f4f5f7;">
+      <tr>
+        <td align="center" style="padding:24px 12px;">
+          <table role="presentation" width="640" cellpadding="0" cellspacing="0" border="0" style="max-width:640px;width:100%;background:#ffffff;border:1px solid #e5e7eb;border-radius:8px;overflow:hidden;">
+            <tr>
+              <td style="background:#0f172a;padding:20px 24px;color:#ffffff;">
+                <div style="font-size:12px;letter-spacing:0.08em;text-transform:uppercase;color:#94a3b8;">Weekly MCP Competitive Update</div>
+                <div style="font-size:18px;font-weight:600;margin-top:4px;">December 4, 2026 &mdash; December 11, 2026</div>
+              </td>
+            </tr>
+
+            <tr>
+              <td style="padding:24px;">
+                <p style="margin:0 0 16px 0;">Hi Mark,</p>
+                <p style="margin:0 0 16px 0;">Here is this week's concise MCP competitive intelligence update.</p>
+
+                <h2 style="margin:24px 0 8px 0;font-size:16px;color:#0f172a;border-bottom:1px solid #e5e7eb;padding-bottom:6px;">1. Executive Summary</h2>
+                <ul style="margin:0 0 0 0;padding-left:20px;">
+                  <li style="margin-bottom:6px;">Pimcore shipped <strong>Platform Version 2026.4</strong> (around Dec 7) and graduated the <strong>Pimcore Agent from beta to generally available</strong> in the Enterprise edition, with external AI assistants (ChatGPT, Claude, Copilot) connecting via MCP over OAuth; 2026.4 is also designated a 3-year Long-Term Support release.</li>
+                  <li style="margin-bottom:6px;">Informatica announced four <strong>AWS re:Invent (Nov 30) innovations</strong> that the prior report missed: Expanded Headless MCP servers GA inside Amazon Bedrock AgentCore, AWS Agent Registry and AWS Quick; AWS Quick Plugin GA; Kiro Agentic Data Engineering Plugin (preview); and an India POD &mdash; making AWS the third hyperscaler MCP surface for Informatica in two months after Microsoft Foundry and Oracle Select AI.</li>
+                  <li style="margin-bottom:6px;">Pimcore was also named a <strong>Niche Player in the 2026 Gartner Magic Quadrant for Digital Experience Platforms</strong> (Nov 30 Rietsch blog), reinforcing its agent-ready platform positioning after its Oct 19 PIM-MQ Visionary placement.</li>
+                  <li style="margin-bottom:6px;">Syndigo published a <strong>Dec 9 Frontier Commerce 2027 strategy playbook</strong> (JB Blanchard) that makes the Syndigo MCP + Microsoft Copilot pattern a concrete operational recommendation for brands planning Q1 2027.</li>
+                  <li style="margin-bottom:0;">Akeneo extended its 2027 agentic-commerce narrative with a <strong>Dec 7 blog on &ldquo;channel intelligence&rdquo;</strong> &mdash; four requirements an agent needs (current channel knowledge, reusable mappings, reliable connectivity, adaptive activation layer) before any MCP-driven write can actually land on a retailer's shelf.</li>
+                </ul>
+
+                <h2 style="margin:28px 0 8px 0;font-size:16px;color:#0f172a;border-bottom:1px solid #e5e7eb;padding-bottom:6px;">2. Key Updates This Week</h2>
+
+                <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin:12px 0;border:1px solid #e5e7eb;border-radius:6px;background:#fafafa;">
+                  <tr>
+                    <td style="padding:14px 16px;">
+                      <div style="font-weight:600;color:#0f172a;">Pimcore <span style="display:inline-block;margin-left:8px;font-size:11px;font-weight:600;color:#065f46;background:#d1fae5;padding:2px 8px;border-radius:999px;text-transform:uppercase;letter-spacing:0.04em;">New</span></div>
+                      <p style="margin:8px 0 6px 0;"><strong>Summary:</strong> Pimcore Platform Version 2026.4 shipped around Dec 7, 2026 (coverage by h1.nl on Dec 7, ISVWorld Dec 7; <code>pimcore/pimcore-agent-bundle</code> docs confirm 2026.4 is the GA release and the LTS designation with three years of extended support in Pimcore Enterprise and Enterprise PaaS). The Pimcore Agent is now <strong>generally available in Enterprise</strong> (natural-language questions over product data, draft changes routed through Change Control for human approval, agent-assisted configuration of data models, Datahub set-ups and reports). External AI assistants &mdash; ChatGPT, Claude, Microsoft Copilot &mdash; can connect to Pimcore via <strong>MCP over OAuth 2.0</strong>, with service-account support and field-level restrictions through Datahub Simple REST, plus the option for custom MCP servers. 2026.4 also introduces a Service User type (so permissions code must now cover it explicitly), a new Classification Store engine, a visual Reports Builder, and portal edits with the same Change Control review flow. Companion v2026.3.9 (Dec 10) adds a formal Pimcore threat model document plus 10+ further security tightenings (WYSIWYG link permissions, WebDAV publish permission for locks, URL-policy enforcement on direct document links, sandboxed-template container restrictions, stored password masking in editmode/merge, deactivated-user session teardown).</p>
+                      <p style="margin:0 0 6px 0;"><strong>Why it matters:</strong> This is Pimcore's first production-ready, non-beta Agent + MCP posture &mdash; coupled with an LTS commitment that raises the bar for enterprise buyers comparing MCP maturity at NRF 2027. The HITL-via-Change-Control + OAuth + per-field Datahub pattern tracks very closely with Syndigo's and Reltio's write-gated models, and the open-core option plus Service User type is a different enterprise identity story than the hosted MCPs of Informatica, Reltio, and Syndigo.</p>
+                      <div style="margin-top:6px;font-size:13px;color:#475569;">
+                        <strong>Source:</strong>
+                        <ul style="margin:4px 0 0 0;padding-left:18px;">
+                          <li><a href="https://www.h1.nl/kenniscentrum/pim/pimcore-2026-4-ai-agent-mcp-productdata/" style="color:#2563eb;text-decoration:none;">Pimcore 2026.4: AI Agent, MCP en slimmer productdatabeheer (h1.nl, Dec 7, 2026)</a></li>
+                          <li><a href="https://www.isvworld.com/search/news/3136618" style="color:#2563eb;text-decoration:none;">Pimcore 2026.4: AI Agent, MCP and smarter product data management (ISVWorld, Dec 7, 2026)</a></li>
+                          <li><a href="https://docs.pimcore.com/platform/Paas/Pimcore_Agent/" style="color:#2563eb;text-decoration:none;">Pimcore Agent on PaaS &mdash; &ldquo;released with platform version 2026.4&rdquo; (Pimcore docs)</a></li>
+                          <li><a href="https://docs.pimcore.com/platform/next/Pimcore/Upgrade_Notes/" style="color:#2563eb;text-decoration:none;">Upgrade Notes &mdash; Pimcore 2026.4.0 (Pimcore docs)</a></li>
+                          <li><a href="https://github.com/pimcore/pimcore/releases/tag/v2026.3.9" style="color:#2563eb;text-decoration:none;">pimcore/pimcore v2026.3.9 release &mdash; threat model + 10+ further security tightenings (GitHub, Dec 10, 2026)</a></li>
+                        </ul>
+                      </div>
+                    </td>
+                  </tr>
+                </table>
+
+                <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin:12px 0;border:1px solid #e5e7eb;border-radius:6px;background:#fafafa;">
+                  <tr>
+                    <td style="padding:14px 16px;">
+                      <div style="font-weight:600;color:#0f172a;">Informatica <span style="display:inline-block;margin-left:8px;font-size:11px;font-weight:600;color:#065f46;background:#d1fae5;padding:2px 8px;border-radius:999px;text-transform:uppercase;letter-spacing:0.04em;">New</span></div>
+                      <p style="margin:8px 0 6px 0;"><strong>Summary:</strong> At AWS re:Invent 2026 (Las Vegas, Nov 30) Informatica from Salesforce announced four innovations across AWS agentic surfaces. (1) <strong>Expanded Headless MCP servers for Amazon Bedrock AgentCore, AWS Agent Registry and AWS Quick &mdash; GA now</strong>: AI agents can connect directly to Informatica CDGC and MDM data, query cataloged datasets and infer multi-domain relationships; Informatica connectors (Catalog Discovery MCP and CLAIRE Data Exploration Agent MCP) are live in the AWS Quick catalog and in AgentCore via AgentCore Gateway with OAuth 2.1. (2) <strong>AWS Quick Plugin &mdash; GA</strong>, as a launch partner; the plugin brings automated data management and metadata intelligence into AWS Quick agentic workflows, including a &ldquo;Catalog and Data Discovery&rdquo; skill that treats missing CDGC metadata as an explicit gap rather than guessing. (3) <strong>Agentic Data Engineering Plugin for Kiro &mdash; preview</strong>: developers describe transformation logic in natural language in Kiro and the autonomous agent generates reviewable SQL pipelines with bronze/silver/gold medallion YAML, Snowflake and Databricks execution, HITL diff review, decision logging, and publish-to-IDMC deploy. (4) <strong>Global infrastructure expansion</strong> with a new India POD (GA) and CDI support for Amazon Redshift Data Sharing (preview). Coverage by Futurum (Dec 2), TechPlugged (Nov 30), ipaas.it (Dec 1), Salesforce Japan (Dec 7 translation of the Nov 30 newsroom).</p>
+                      <p style="margin:0 0 6px 0;"><strong>Why it matters:</strong> Third hyperscaler MCP surface in two months (Microsoft Foundry Nov 17, Oracle Select AI Oct 27, now AWS Nov 30) &mdash; Informatica is converting its &ldquo;MCP-everywhere&rdquo; narrative into measurable SKU-level footprint on every major enterprise agent platform. Kiro's natural-language-to-governed-SQL agent is the first explicit MCP-adjacent entry into the AI-assisted-development lifecycle from this vendor set.</p>
+                      <div style="margin-top:6px;font-size:13px;color:#475569;">
+                        <strong>Source:</strong>
+                        <ul style="margin:4px 0 0 0;padding-left:18px;">
+                          <li><a href="https://www.salesforce.com/news/stories/informatica-aws-enterprise-ai-workflows/" style="color:#2563eb;text-decoration:none;">Informatica &amp; AWS: Enterprise AI Workflows (Salesforce Newsroom, Nov 30, 2026)</a></li>
+                          <li><a href="https://www.informatica.com/blogs/unlocking-ai-ready-data-informatica-innovations-at-aws-re-invent-2026.html" style="color:#2563eb;text-decoration:none;">Unlocking AI-Ready Data: Informatica innovations at AWS re:Invent 2026 (Informatica blog, Nov 30, 2026)</a></li>
+                          <li><a href="https://futurumgroup.com/insights/salesforce-and-informatica-bet-on-aws-to-own-enterprise-agent-context/" style="color:#2563eb;text-decoration:none;">Salesforce and Informatica Bet on AWS to Own Enterprise Agent Context (Futurum, Dec 2, 2026)</a></li>
+                          <li><a href="https://techplugged.com/informatica-aws-agentic-data-management-reinvent/" style="color:#2563eb;text-decoration:none;">Informatica brings data governance tools into AWS agent platforms (TechPlugged, Nov 30, 2026)</a></li>
+                        </ul>
+                      </div>
+                    </td>
+                  </tr>
+                </table>
+
+                <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin:12px 0;border:1px solid #e5e7eb;border-radius:6px;background:#fafafa;">
+                  <tr>
+                    <td style="padding:14px 16px;">
+                      <div style="font-weight:600;color:#0f172a;">Pimcore <span style="display:inline-block;margin-left:8px;font-size:11px;font-weight:600;color:#1e40af;background:#dbeafe;padding:2px 8px;border-radius:999px;text-transform:uppercase;letter-spacing:0.04em;">Updated</span></div>
+                      <p style="margin:8px 0 6px 0;"><strong>Summary:</strong> In parallel with the 2026.4 release, Pimcore Managing Director Dietmar Rietsch published a Nov 30, 2026 blog positioning Pimcore as a <strong>Niche Player in the inaugural 2026 Gartner Magic Quadrant for Digital Experience Platforms</strong>. The post explicitly frames the Pimcore Agent SDK and Studio Agent Skills as &ldquo;agents that work inside your data, not around it,&rdquo; with enrichment and content tasks running where the data already lives and is governed &mdash; a direct tie-back to the 2026.4 Agent GA and MCP posture.</p>
+                      <p style="margin:0 0 6px 0;"><strong>Why it matters:</strong> Second 2026 Gartner recognition after the Oct 12 PIM MQ Visionary spot. The DXP analyst placement broadens the frame from PIM into the wider governed-content-and-experience market where Stibo Systems' MCP messaging will also land &mdash; relevant for positioning Stibo's MCP story to DXP-adjacent buyers.</p>
+                      <div style="margin-top:6px;font-size:13px;color:#475569;">
+                        <strong>Source:</strong>
+                        <ul style="margin:4px 0 0 0;padding-left:18px;">
+                          <li><a href="https://pimcore.com/en/resources/blog/the-experience-is-only-as-good-as-the-data.-pimcore-named-a-niche-player-in-the-2026-gartner-magic-quadrant-for-digital-experience-platforms" style="color:#2563eb;text-decoration:none;">The experience is only as good as the data. Pimcore named a Niche Player in the 2026 Gartner MQ for DXP (Pimcore blog, Nov 30, 2026)</a></li>
+                        </ul>
+                      </div>
+                    </td>
+                  </tr>
+                </table>
+
+                <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin:12px 0;border:1px solid #e5e7eb;border-radius:6px;background:#fafafa;">
+                  <tr>
+                    <td style="padding:14px 16px;">
+                      <div style="font-weight:600;color:#0f172a;">Syndigo <span style="display:inline-block;margin-left:8px;font-size:11px;font-weight:600;color:#1e40af;background:#dbeafe;padding:2px 8px;border-radius:999px;text-transform:uppercase;letter-spacing:0.04em;">Updated</span></div>
+                      <p style="margin:8px 0 6px 0;"><strong>Summary:</strong> Dec 9, 2026 Syndigo blog &ldquo;Frontier Commerce strategy for 2027: 5 moves for Q1&rdquo; (JB Blanchard) converts the Nov 18 Microsoft Ignite MCP launch and Dec 2 live-demo webinar into an operational playbook for the first 90 days of 2027: (1) name one product-data owner and settle what &ldquo;correct&rdquo; means; (2) pick one launch workflow to make fast; (3) embed AI inside the assistant teams already open &mdash; the post calls out the Syndigo MCP + Microsoft Copilot pattern explicitly (&ldquo;MCP (Model Context Protocol) is an open standard that lets AI assistants connect to other software, so Syndigo works inside Copilot&rdquo;); (4) one named reviewer approves anything customers see; (5) track shelf dates and misses. CEO Simon Angove is quoted throughout, consistent with Microsoft Ignite &ldquo;Partner Keynote: Ignite Frontier Transformation&rdquo; framing.</p>
+                      <p style="margin:0 0 6px 0;"><strong>Why it matters:</strong> Converts Syndigo MCP into a buyer-side operating-model recommendation, not a product capability &mdash; makes it easier for brand and retailer buyers to put Syndigo-MCP-in-Copilot into their 2027 plan. Reinforces that &ldquo;MCP inside the AI assistant your team already opens&rdquo; is now part of Syndigo's stated go-to-market thesis.</p>
+                      <div style="margin-top:6px;font-size:13px;color:#475569;">
+                        <strong>Source:</strong>
+                        <ul style="margin:4px 0 0 0;padding-left:18px;">
+                          <li><a href="https://syndigo.com/blog/frontier-commerce-strategy-2027/" style="color:#2563eb;text-decoration:none;">Do you have a Frontier Commerce strategy for 2027? 5 moves for Q1 (Syndigo blog, Dec 9, 2026)</a></li>
+                          <li><a href="https://syndigo.com/syndigo-mcp/" style="color:#2563eb;text-decoration:none;">Syndigo MCP Server product page</a></li>
+                        </ul>
+                      </div>
+                    </td>
+                  </tr>
+                </table>
+
+                <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin:12px 0;border:1px solid #e5e7eb;border-radius:6px;background:#fafafa;">
+                  <tr>
+                    <td style="padding:14px 16px;">
+                      <div style="font-weight:600;color:#0f172a;">Akeneo <span style="display:inline-block;margin-left:8px;font-size:11px;font-weight:600;color:#1e40af;background:#dbeafe;padding:2px 8px;border-radius:999px;text-transform:uppercase;letter-spacing:0.04em;">Updated</span></div>
+                      <p style="margin:8px 0 6px 0;"><strong>Summary:</strong> Dec 7, 2026 Akeneo blog &ldquo;Great Content, Failed Listing: Why AI Agents Need Channel Intelligence&rdquo; extends the Dec 2&ndash;3 2027 narrative with a <strong>channel intelligence</strong> framework. Four requirements before an agent can activate content on a retailer channel: (1) current channel knowledge (up-to-date taxonomies, required attributes, validation rules, content constraints per destination); (2) reusable mappings between the internal product model and each destination schema; (3) reliable connectivity (push updates, fix errors at source); (4) an adaptive activation layer that spots publication issues in real time and adjusts as channel requirements change. Explicitly argues &ldquo;great content&rdquo; is insufficient without channel-aware governance for the agent.</p>
+                      <p style="margin:0 0 6px 0;"><strong>Why it matters:</strong> MCP-adjacent (Akeneo MCP Server is the mechanism but not named in the post). Sharpens the agent-write quality bar: it is no longer enough for an agent to generate correct copy &mdash; it must understand the destination's schema and rules, or the write fails silently. Aligns with and reinforces the governance-as-growth-strategy thesis from Dec 2&ndash;3.</p>
+                      <div style="margin-top:6px;font-size:13px;color:#475569;">
+                        <strong>Source:</strong>
+                        <ul style="margin:4px 0 0 0;padding-left:18px;">
+                          <li><a href="https://www.akeneo.com/blog/great-content-failed-listing-why-ai-agents-need-channel-intelligence/" style="color:#2563eb;text-decoration:none;">Great Content, Failed Listing: Why AI Agents Need Channel Intelligence (Akeneo blog, Dec 7, 2026)</a></li>
+                        </ul>
+                      </div>
+                    </td>
+                  </tr>
+                </table>
+
+                <h2 style="margin:28px 0 8px 0;font-size:16px;color:#0f172a;border-bottom:1px solid #e5e7eb;padding-bottom:6px;">3. Notable Patterns</h2>
+                <ul style="margin:0 0 0 0;padding-left:20px;">
+                  <li style="margin-bottom:6px;"><strong>MCP write capability is now a shipped enterprise feature, not an announcement.</strong> Pimcore Agent GA (2026.4) joins Syndigo MCP writes (Nov 18) + Reltio custom agents as LRTs (Dec 2) + Inriver Review Agent + Akeneo human-reviewed writes as production-ready write-with-HITL MCP surfaces. Read-only MCP looks increasingly dated.</li>
+                  <li style="margin-bottom:6px;"><strong>&ldquo;MCP on the hyperscaler of the agent&rdquo; is becoming a measurable footprint, not a thesis.</strong> Informatica now ships MCP natively on AWS (Nov 30), Microsoft Foundry (Nov 17) and Oracle Select AI (Oct 27); Profisee + Syndigo + SAP are consolidating on Microsoft Fabric / Copilot / Foundry. The question has shifted from &ldquo;do you support MCP?&rdquo; to &ldquo;on which agent platforms is your MCP certified and available today?&rdquo;</li>
+                  <li style="margin-bottom:0;"><strong>Governance granularity is sharpening below the agent.</strong> Pimcore 2026.4 introduces a dedicated Service User type (permissions code must cover it); Akeneo Dec 7 adds a channel-intelligence quality bar for writes; Syndigo Dec 9 names a single product-data owner as prerequisite move #1 for 2027. The frame is converging on &ldquo;named identity + named owner + named destination rule&rdquo; for every agent write.</li>
+                </ul>
+
+                <h2 style="margin:28px 0 8px 0;font-size:16px;color:#0f172a;border-bottom:1px solid #e5e7eb;padding-bottom:6px;">4. No Relevant Updates</h2>
+                <ul style="margin:0 0 0 0;padding-left:20px;">
+                  <li style="margin-bottom:6px;"><strong>SAP MDG</strong> &mdash; No new MDG-specific MCP delta this week; Dec 1 SAP Japan localisation was captured last week; MDG + Reltio in SAP BDC still on track for Q1 2027 GA with the Enterprise AI Gateway.</li>
+                  <li style="margin-bottom:6px;"><strong>Reltio</strong> &mdash; Bi-weekly release pause continued through Dec 4; next PRD (2026.2.3.0) is DEV/TEST Dec 11, PRD Dec 18. No new primary content this week beyond the Dec 2&ndash;3 Autonomous Agents material already reported.</li>
+                  <li style="margin-bottom:6px;"><strong>Profisee</strong> &mdash; No new primary content; Profisee Anywhere for Microsoft Fabric GA still expected &ldquo;during December 2026&rdquo;; no formal GA press release yet this week.</li>
+                  <li style="margin-bottom:6px;"><strong>Salsify</strong> &mdash; No net-new primary MCP/agent content this week; Dec 7 LinkedIn &ldquo;2026 Wrapped&rdquo; + Amazon Shop Direct Merchant Workspace listing; Dec 15 Salsify &times; ChannelSight &times; Digital Shelf Institute &ldquo;Kerry's Journey&rdquo; webinar scheduled.</li>
+                  <li style="margin-bottom:0;"><strong>Inriver</strong> &mdash; No new content after the Dec 2 Winter 2026 release; next Inspire UI milestone is the Jan 4, 2027 legacy UI retirement.</li>
+                </ul>
+
+                <h2 style="margin:28px 0 8px 0;font-size:16px;color:#0f172a;border-bottom:1px solid #e5e7eb;padding-bottom:6px;">5. Suggested Follow-Up</h2>
+                <ul style="margin:0 0 0 0;padding-left:20px;">
+                  <li style="margin-bottom:6px;">Benchmark Stibo's MCP governance posture against <strong>Pimcore 2026.4's Service User type + Change Control HITL + OAuth 2.0 + per-field Datahub restriction</strong> pattern, now that it is GA with 3-year LTS &mdash; Pimcore has moved the open-core enterprise baseline for MCP writes.</li>
+                  <li style="margin-bottom:6px;">Decide whether Stibo's MCP messaging should name the specific <strong>hyperscaler agent platforms</strong> on which it is certified and available today (as Informatica now does for AWS + Microsoft Foundry + Oracle Select AI) rather than describing MCP support in the abstract; NRF 2027 buyers will likely ask platform-by-platform.</li>
+                  <li style="margin-bottom:0;">Review Syndigo's Dec 9 &ldquo;5 moves for Q1 2027&rdquo; playbook &mdash; specifically the &ldquo;name one owner&rdquo; framing &mdash; against Stibo's own buyer-facing positioning for governed MCP writes in PIM/PXM.</li>
+                </ul>
+
+                <p style="margin:24px 0 0 0;font-size:12px;color:#64748b;">Scope: Informatica, SAP MDG, Reltio, Profisee, Akeneo, Salsify, Inriver, Pimcore, Syndigo. Sources are publicly available; MCP-adjacent framing used when a source discusses AI agents, semantic access or governed data without naming MCP explicitly.</p>
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+  </body>
+</html>
