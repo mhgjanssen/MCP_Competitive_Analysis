@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Weekly MCP Competitive Update – December 11, 2026 to December 18, 2026</title>
+  </head>
+  <body style="margin:0;padding:0;background:#f4f5f7;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;color:#1f2937;line-height:1.5;">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#f4f5f7;">
+      <tr>
+        <td align="center" style="padding:24px 12px;">
+          <table role="presentation" width="640" cellpadding="0" cellspacing="0" border="0" style="max-width:640px;width:100%;background:#ffffff;border:1px solid #e5e7eb;border-radius:8px;overflow:hidden;">
+            <tr>
+              <td style="background:#0f172a;padding:20px 24px;color:#ffffff;">
+                <div style="font-size:12px;letter-spacing:0.08em;text-transform:uppercase;color:#94a3b8;">Weekly MCP Competitive Update</div>
+                <div style="font-size:18px;font-weight:600;margin-top:4px;">December 11, 2026 &mdash; December 18, 2026</div>
+              </td>
+            </tr>
+
+            <tr>
+              <td style="padding:24px;">
+                <p style="margin:0 0 16px 0;">Hi Mark,</p>
+                <p style="margin:0 0 16px 0;">Here is this week's concise MCP competitive intelligence update.</p>
+
+                <h2 style="margin:24px 0 8px 0;font-size:16px;color:#0f172a;border-bottom:1px solid #e5e7eb;padding-bottom:6px;">1. Executive Summary</h2>
+                <ul style="margin:0 0 0 0;padding-left:20px;">
+                  <li style="margin-bottom:6px;">Reltio pushed <strong>2026.2.3.0 to production (Dec 18)</strong>, adding <strong>agent plans for custom agents</strong>, the ability to <strong>stop a running agent mid-execution without losing results</strong>, <strong>bulk AI-assisted review of job records in long-running tasks</strong>, and <strong>knowledge-base search inside the Data Explorer agent</strong> &mdash; further sharpening Reltio's &ldquo;built on MCP&rdquo; autonomous-agent control plane.</li>
+                  <li style="margin-bottom:6px;">Pimcore <strong>Platform 2026.4 formally shipped</strong> (GitHub Dec 15, launch blog Dec 16), confirming the Pimcore Agent GA, MCP over OAuth 2.0 with service users, and 3-year LTS designation that were pre-reported last week via press coverage.</li>
+                  <li style="margin-bottom:6px;">Informatica delivered its <strong>Dec 15 Tech Tuesday &ldquo;Context and Trust in Action&rdquo;</strong>, formally introducing the new <strong>IDMC AI Agent Engineering service</strong> and demoing CDGC MCPs (Metadata Search, Catalog Discovery, Curation) + a <strong>CLAIRE Data Quality MCP</strong> that AI-generates data quality rules inside Claude Desktop.</li>
+                  <li style="margin-bottom:6px;">SAP executives publicly confirmed the <strong>SAP MDG + SAP Reltio complementary MDM architecture inside SAP BDC</strong> in two primary sources this week (Dec 15 The New Stack with Irfan Khan and Dominik Metzger; Dec 18 SAP Community Japan advent blog) &mdash; the clearest external framing yet of why SAP bought Reltio.</li>
+                  <li style="margin-bottom:0;">Akeneo accelerated its governance-first 2027 content cadence with <strong>four new publications (Dec 11, Dec 17, Dec 17, Dec 18)</strong> &mdash; including a formal &ldquo;B2A commerce&rdquo; framing and a Product Data Readiness Scorecard &mdash; positioning governed product data as the prerequisite for agentic commerce.</li>
+                </ul>
+
+                <h2 style="margin:28px 0 8px 0;font-size:16px;color:#0f172a;border-bottom:1px solid #e5e7eb;padding-bottom:6px;">2. Key Updates This Week</h2>
+
+                <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin:12px 0;border:1px solid #e5e7eb;border-radius:6px;background:#fafafa;">
+                  <tr>
+                    <td style="padding:14px 16px;">
+                      <div style="font-weight:600;color:#0f172a;">Reltio <span style="display:inline-block;margin-left:8px;font-size:11px;font-weight:600;color:#065f46;background:#d1fae5;padding:2px 8px;border-radius:999px;text-transform:uppercase;letter-spacing:0.04em;">New</span></div>
+                      <p style="margin:8px 0 6px 0;"><strong>Summary:</strong> Reltio 2026.2.3.0 reached production Dec 18, 2026 (DEV/TEST Dec 11). Four autonomous-agent additions: (1) <strong>Agent plans for custom agents</strong> &mdash; the Builder Assistant now generates a visible, step-by-step execution plan from an agent's instructions, tools and capabilities, which a user can review, refine in natural language, and lock in to improve accuracy, latency and cost. (2) <strong>Stop running agents mid-execution</strong> without losing completed results; the Execution Details card shows record counts at stop time and remaining records stay in Pending. (3) <strong>Bulk review of job records in automated long-running tasks</strong> &mdash; select multiple Needs-Review or Processing-Failed records from a completed job, converse with an AI agent to propose a resolution plan, approve it, and a child job applies the changes only to those selected records. (4) <strong>Knowledge-base search inside the Data Explorer agent</strong> &mdash; the embedded in-Hub assistant can now ground its answers in Unstructured augmentation knowledge bases (contracts, policies, documents) alongside structured profiles, with inline source citations.</p>
+                      <p style="margin:0 0 6px 0;"><strong>Why it matters:</strong> Reltio is systematically closing the &ldquo;operate at scale&rdquo; gap on top of its MCP-based autonomous agents &mdash; plans add explainability, stop-mid-run adds credit safety, bulk review turns the review queue into an agent workflow, and knowledge-base search extends the Hub-embedded agent across structured and unstructured data in one conversation.</p>
+                      <div style="margin-top:6px;font-size:13px;color:#475569;">
+                        <strong>Source:</strong>
+                        <ul style="margin:4px 0 0 0;padding-left:18px;">
+                          <li><a href="https://docs.reltio.com/en/reltio/release-notes-at-a-glance/2026.2-release-notes/2026.2-bi-weekly-release-notes-rn" style="color:#2563eb;text-decoration:none;">2026.2 bi-weekly Release Notes &mdash; 2026.2.3.0 RN, 18-Dec-2026 (Reltio docs)</a></li>
+                          <li><a href="https://docs.reltio.com/en/products/autonomous-agents/autonomous-agents-overview/automated-long-running-tasks/bulk-review-job-records" style="color:#2563eb;text-decoration:none;">Bulk review job records (Reltio docs, updated Dec 11, 2026)</a></li>
+                        </ul>
+                      </div>
+                    </td>
+                  </tr>
+                </table>
+
+                <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin:12px 0;border:1px solid #e5e7eb;border-radius:6px;background:#fafafa;">
+                  <tr>
+                    <td style="padding:14px 16px;">
+                      <div style="font-weight:600;color:#0f172a;">Pimcore <span style="display:inline-block;margin-left:8px;font-size:11px;font-weight:600;color:#1e40af;background:#dbeafe;padding:2px 8px;border-radius:999px;text-transform:uppercase;letter-spacing:0.04em;">Updated</span></div>
+                      <p style="margin:8px 0 6px 0;"><strong>Summary:</strong> Pimcore Platform Version 2026.4 was formally released on GitHub Dec 15, 2026 (v2026.4.0 tag) with the Dec 16 launch blog &ldquo;AI at the Core, Power for Business Users, Built for the Long Term&rdquo; by Product Manager Patrick Heigl. Confirms what pre-release coverage flagged last week: <strong>Pimcore Agent GA in Enterprise</strong> (natural-language work over product/asset/master data and configuration, always scoped to the signed-in user's permissions, with proposals routed through Change Control); <strong>MCP interoperability</strong> via three streams &mdash; Datahub Simple REST MCP (read-only, field-level restriction), custom MCP servers, and the Pimcore Agent itself using the same internal MCP tools; <strong>OAuth-authenticated access</strong> from Claude, Copilot, ChatGPT and other assistants with dedicated <strong>service users</strong> (<code>serviceuser</code> type with <code>datahub:read</code> scope, <code>client_credentials</code> grant, per-configuration allow-list). 2026.4 is also designated an <strong>LTS release with 3 years of extended support</strong> (Enterprise + Enterprise PaaS). The Dec 15 GitHub tag also folds in the GHSA-jj2j-6288-h853 thumbnail path fix plus WebDAV and template-sandbox hardening.</p>
+                      <p style="margin:0 0 6px 0;"><strong>Why it matters:</strong> Pimcore now has a complete, documented, open-standard MCP posture end-to-end (identity type, OAuth scope, field-level restriction, HITL, LTS) that enterprise buyers can evaluate against hosted MCPs from Informatica, Reltio and Syndigo.</p>
+                      <div style="margin-top:6px;font-size:13px;color:#475569;">
+                        <strong>Source:</strong>
+                        <ul style="margin:4px 0 0 0;padding-left:18px;">
+                          <li><a href="https://pimcore.com/en/resources/blog/pimcore-platform-version-2026-4" style="color:#2563eb;text-decoration:none;">Pimcore Platform Version 2026.4: AI at the Core, Power for Business Users, Built for the Long Term (Pimcore blog, Dec 16, 2026)</a></li>
+                          <li><a href="https://github.com/pimcore/pimcore/releases/tag/v2026.4.0" style="color:#2563eb;text-decoration:none;">v2026.4.0 release tag (GitHub, Dec 15, 2026)</a></li>
+                          <li><a href="https://docs.pimcore.com/platform/next/Datahub_Simple_Rest/MCP_Server/" style="color:#2563eb;text-decoration:none;">Datahub Simple REST &mdash; MCP Server Integration (Pimcore docs)</a></li>
+                          <li><a href="https://docs.pimcore.com/platform/next/Studio_Backend/Installation_and_Configuration/Service_Users/" style="color:#2563eb;text-decoration:none;">Service Users (Pimcore docs)</a></li>
+                        </ul>
+                      </div>
+                    </td>
+                  </tr>
+                </table>
+
+                <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin:12px 0;border:1px solid #e5e7eb;border-radius:6px;background:#fafafa;">
+                  <tr>
+                    <td style="padding:14px 16px;">
+                      <div style="font-weight:600;color:#0f172a;">Informatica <span style="display:inline-block;margin-left:8px;font-size:11px;font-weight:600;color:#1e40af;background:#dbeafe;padding:2px 8px;border-radius:999px;text-transform:uppercase;letter-spacing:0.04em;">Updated</span></div>
+                      <p style="margin:8px 0 6px 0;"><strong>Summary:</strong> Dec 15, 2026 Tech Tuesday &ldquo;Context and Trust in Action: A Deep Dive into Governance &amp; Data Quality MCPs&rdquo; delivered (Khadarvali Shaik, Paul Urban, Vivek Singh). Formally introduces the <strong>AI Agent Engineering service in IDMC</strong> and walks through the CDGC MCPs &mdash; <strong>Metadata Search</strong> (fast asset lookups), <strong>Catalog Discovery</strong> (filtered complete catalog searches), <strong>Curation</strong> (enriches assets with glossary terms, classifications, business metadata) &mdash; plus the <strong>CLAIRE Data Quality MCP</strong>, all connected to Claude Desktop. Live demos: configure and connect Informatica MCPs in Claude Desktop; trace any attribute/glossary term/table/column through lineage, transformations, reports, glossary, owners and related assets; check an asset's data quality score and <strong>have the LLM generate a Data Quality rule for it</strong>. Companion piece to the Dec 1 &ldquo;Context and Trust in Any UI&rdquo; session (Snowflake Cortex Code, Databricks Genie, Claude Desktop).</p>
+                      <p style="margin:0 0 6px 0;"><strong>Why it matters:</strong> First time Informatica names an &ldquo;AI Agent Engineering&rdquo; service as the IDMC home for its MCP catalog, and the DQ-rule-generation demo is the strongest &ldquo;MCP writes back into the catalog&rdquo; story Informatica has publicly shown. Reinforces the Dec 1 &ldquo;MCP as context in the native UI&rdquo; thesis with a governance- and DQ-specific second episode.</p>
+                      <div style="margin-top:6px;font-size:13px;color:#475569;">
+                        <strong>Source:</strong>
+                        <ul style="margin:4px 0 0 0;padding-left:18px;">
+                          <li><a href="https://success.informatica.com/explore/tt-webinars/context-and-trust-in-action--a-deep-dive-into-governance---data-.html" style="color:#2563eb;text-decoration:none;">Context and Trust in Action: A Deep Dive into Governance &amp; Data Quality MCPs (Informatica Success, Dec 15, 2026)</a></li>
+                          <li><a href="https://event.on24.com/wcc/r/5561893/A81CCB0F1C64FB781B1C55804C0317FE" style="color:#2563eb;text-decoration:none;">Tech Tuesdays Webinar &mdash; on-demand recording (ON24)</a></li>
+                        </ul>
+                      </div>
+                    </td>
+                  </tr>
+                </table>
+
+                <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin:12px 0;border:1px solid #e5e7eb;border-radius:6px;background:#fafafa;">
+                  <tr>
+                    <td style="padding:14px 16px;">
+                      <div style="font-weight:600;color:#0f172a;">SAP MDG <span style="display:inline-block;margin-left:8px;font-size:11px;font-weight:600;color:#1e40af;background:#dbeafe;padding:2px 8px;border-radius:999px;text-transform:uppercase;letter-spacing:0.04em;">Updated</span></div>
+                      <p style="margin:8px 0 6px 0;"><strong>Summary:</strong> Two primary sources this week formalise the SAP MDG + SAP Reltio complementary MDM architecture inside SAP BDC. (1) <strong>Dec 15 The New Stack</strong> piece by Frederic Lardinois (&ldquo;It's never just SAP&rdquo;) quotes SAP president of Industry AI Dominik Metzger and SAP data &amp; AI leader Irfan Khan explaining that <strong>&ldquo;SAP's own Master Data Governance tool only ever handled this for its core ERP system &hellip; That's a big reason SAP bought Reltio&rdquo;</strong>, and confirming Reltio is &ldquo;now generally available in Business Data Cloud, where it reconciles records across SAP and third-party systems.&rdquo; (2) <strong>Dec 18 SAP Community Japan advent blog</strong> (Advent Calendar 2026) lays out the same architecture end-to-end: MDG = <strong>central governance at the data source</strong> (S/4HANA), Reltio = <strong>cross-source data unification plus data quality &amp; profiling</strong>, both reachable inside SAP BDC with capacity-unit-based procurement, and SAP Reltio integrated data-product capabilities on track for <strong>Q1 2027 GA</strong>. No MCP 2026-07-28 statement.</p>
+                      <p style="margin:0 0 6px 0;"><strong>Why it matters:</strong> This is the most explicit public positioning yet of why SAP bought Reltio (non-SAP + cross-source), sold directly by SAP executives rather than Reltio marketing &mdash; important framing for how SAP's MCP-governed MDM story will land at NRF 2027.</p>
+                      <div style="margin-top:6px;font-size:13px;color:#475569;">
+                        <strong>Source:</strong>
+                        <ul style="margin:4px 0 0 0;padding-left:18px;">
+                          <li><a href="https://thenewstack.io/sap-agents-business-context/" style="color:#2563eb;text-decoration:none;">&ldquo;It's never just SAP&rdquo;: what SAP's own executives really think about AI agent context (The New Stack, Dec 15, 2026)</a></li>
+                          <li><a href="https://community.sap.com/t5/technology-blog-posts-by-sap/sap%E3%81%AE%E3%83%9E%E3%82%B9%E3%82%BF%E3%83%87%E3%83%BC%E3%82%BF%E7%AE%A1%E7%90%86%E6%88%A6%E7%95%A5%E3%81%AE%E9%80%B2%E5%8C%96-sap-reltio%E3%81%8C%E5%AE%9F%E7%8F%BE%E3%81%99%E3%82%8B%E6%96%B0%E3%81%9F%E3%81%AA%E4%BE%A1%E5%80%A4/ba-p/14544528" style="color:#2563eb;text-decoration:none;">SAP&#12398;&#12510;&#12473;&#12479;&#12487;&#12540;&#12479;&#31649;&#29702;&#25126;&#30053;&#12398;&#36914;&#21270; &mdash; SAP Reltio&#12364;&#23455;&#29694;&#12377;&#12427;&#26032;&#12383;&#12394;&#20385;&#20516; (SAP Community, Dec 18, 2026)</a></li>
+                        </ul>
+                      </div>
+                    </td>
+                  </tr>
+                </table>
+
+                <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin:12px 0;border:1px solid #e5e7eb;border-radius:6px;background:#fafafa;">
+                  <tr>
+                    <td style="padding:14px 16px;">
+                      <div style="font-weight:600;color:#0f172a;">Akeneo <span style="display:inline-block;margin-left:8px;font-size:11px;font-weight:600;color:#1e40af;background:#dbeafe;padding:2px 8px;border-radius:999px;text-transform:uppercase;letter-spacing:0.04em;">Updated</span></div>
+                      <p style="margin:8px 0 6px 0;"><strong>Summary:</strong> Four net-new publications continue the governance-first 2027 narrative. (1) <strong>Dec 11 blog &ldquo;Before You Buy Another AI Tool: 7 Questions Commerce IT Should Ask&rdquo;</strong> &mdash; anchor question is &ldquo;Can it show us who changed what, and why?&rdquo;, formalising decision lineage as the evaluation criterion for AI tools; cites Anthropic's &ldquo;harness&rdquo; framing (permissions + memory + guardrails + orchestration + trusted data) as the discipline commerce IT has already built into ERP/PIM/DAM. (2) <strong>Dec 17 blog &ldquo;B2A: When Your First Buyer Is an AI Agent&rdquo;</strong> &mdash; introduces &ldquo;B2A&rdquo; (business-to-agent commerce) as the new category: products now have two buyer types (humans and agents), agents read structured product data and commercial terms (specs, prices, stock, delivery, returns) and skip the hero image, and 85% of October 2026 observed AI-agent requests went to product/search pages. (3) <strong>Dec 17 Journal du Net op-ed by Romain Fouache (Akeneo)</strong> on agentic commerce rewriting the rules &mdash; same thesis in French-language trade press. (4) <strong>Dec 18 blog &ldquo;The Product Data Readiness Scorecard&rdquo;</strong> &mdash; 5-dimension scorecard (coverage/accuracy/consistency/completeness/trust) ending with &ldquo;AI output is checked against your rules and traced to an owner.&rdquo; MCP-adjacent throughout (Akeneo MCP Server is the mechanism but is not named in these posts).</p>
+                      <p style="margin:0 0 6px 0;"><strong>Why it matters:</strong> Akeneo is the most prolific tracked vendor on the governance-and-accountability thesis &mdash; four publications in one week &mdash; and is now explicitly defining a new category (&ldquo;B2A&rdquo;) positioned to make governed product data the entry ticket for agentic commerce. Direct competitive pressure on Stibo's &ldquo;trusted data for agents&rdquo; narrative in Europe.</p>
+                      <div style="margin-top:6px;font-size:13px;color:#475569;">
+                        <strong>Source:</strong>
+                        <ul style="margin:4px 0 0 0;padding-left:18px;">
+                          <li><a href="https://www.akeneo.com/blog/before-you-buy-another-ai-tool-7-questions-commerce-it-should-ask/" style="color:#2563eb;text-decoration:none;">Before You Buy Another AI Tool: 7 Questions Commerce IT Should Ask (Akeneo blog, Dec 11, 2026)</a></li>
+                          <li><a href="https://www.akeneo.com/blog/b2a-commerce-ai-agents/" style="color:#2563eb;text-decoration:none;">B2A: When Your First Buyer Is an AI Agent (Akeneo blog, Dec 17, 2026)</a></li>
+                          <li><a href="https://www.journaldunet.com/retail/1560381-achats-en-ligne-le-commerce-agentique-reecrit-les-regles-du-jeu-a-marche-forcee/" style="color:#2563eb;text-decoration:none;">Achats en ligne: le commerce agentique r&eacute;&eacute;crit les r&egrave;gles du jeu (Journal du Net, Dec 17, 2026)</a></li>
+                          <li><a href="https://www.akeneo.com/blog/product-data-readiness-scorecard/" style="color:#2563eb;text-decoration:none;">The Product Data Readiness Scorecard (Akeneo blog, Dec 18, 2026)</a></li>
+                        </ul>
+                      </div>
+                    </td>
+                  </tr>
+                </table>
+
+                <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin:12px 0;border:1px solid #e5e7eb;border-radius:6px;background:#fafafa;">
+                  <tr>
+                    <td style="padding:14px 16px;">
+                      <div style="font-weight:600;color:#0f172a;">Salsify <span style="display:inline-block;margin-left:8px;font-size:11px;font-weight:600;color:#1e40af;background:#dbeafe;padding:2px 8px;border-radius:999px;text-transform:uppercase;letter-spacing:0.04em;">Updated</span></div>
+                      <p style="margin:8px 0 6px 0;"><strong>Summary:</strong> Two webinars delivered Dec 15, 2026. (1) <strong>&ldquo;Prep for 2027: Using 2026 Features to Supercharge Next Year's Growth&rdquo;</strong> (Claudia Pereira + Randy Clough, 11 AM ET) &mdash; live demo of the advanced PXM Agent, automated workflows and AEO-optimized sites; year-end summary of what shipped on the Salsify platform in 2026. (2) <strong>&ldquo;Kerry's Journey: How Accurate Product Data Becomes a Path to Purchase for Every Channel&rdquo;</strong> (12 PM ET) with Liam Bucher (Kerry), Ken Fuller (ChannelSight) and Lauren Livak Gilbert (Digital Shelf Institute) &mdash; case study on the Salsify&ndash;ChannelSight integration for seamless catalog publishing, paid-media optimisation and agentic-search readiness, with coverage of Salsify Intelligence Suite and FAQ/use-case generation.</p>
+                      <p style="margin:0 0 6px 0;"><strong>Why it matters:</strong> No new MCP-specific product announcement, but both sessions keep PXM Agent + AEO + agentic-shelf positioning in front of brand buyers heading into 2027 planning. MCP-adjacent framing; MCP is not explicitly named in either session description.</p>
+                      <div style="margin-top:6px;font-size:13px;color:#475569;">
+                        <strong>Source:</strong>
+                        <ul style="margin:4px 0 0 0;padding-left:18px;">
+                          <li><a href="https://www.salsify.com/resources/webinar/prep-for-2027-salsify-year-end-recap" style="color:#2563eb;text-decoration:none;">Prep for 2027: Using 2026 Features to Supercharge Next Year's Growth (Salsify webinar)</a></li>
+                          <li><a href="https://www.salsify.com/resources/webinar/kerrys-journey-how-accurate-product-data-becomes-a-path-to-purchase-for-every-channel" style="color:#2563eb;text-decoration:none;">Kerry's Journey: How Accurate Product Data Becomes a Path to Purchase for Every Channel (Salsify webinar)</a></li>
+                        </ul>
+                      </div>
+                    </td>
+                  </tr>
+                </table>
+
+                <h2 style="margin:28px 0 8px 0;font-size:16px;color:#0f172a;border-bottom:1px solid #e5e7eb;padding-bottom:6px;">3. Notable Patterns</h2>
+                <ul style="margin:0 0 0 0;padding-left:20px;">
+                  <li style="margin-bottom:6px;"><strong>Reltio and Pimcore are converging on the same &ldquo;agent plan + HITL + stop/rollback&rdquo; control model</strong>, independently landing within one week of each other (Reltio agent plans + stop-mid-run Dec 18; Pimcore Agent GA with Change Control proposals + Service User Dec 15&ndash;16). The governed-write control plane is becoming a shared blueprint, not a differentiator.</li>
+                  <li style="margin-bottom:6px;"><strong>&ldquo;MCP writes back into the catalog/graph&rdquo; is the next frontier.</strong> Informatica's Dec 15 demo of LLM-generated Data Quality rules via CLAIRE DQ MCP and Reltio's bulk AI-driven resolution of Needs-Review records both treat the MCP as a two-way surface that updates governed metadata, not just reads from it.</li>
+                  <li style="margin-bottom:0;"><strong>SAP's MDG + Reltio co-existence narrative is now being carried by SAP's own executives and SAP Community authors</strong> (The New Stack Dec 15; SAP Community Japan Dec 18), not just by Reltio marketing &mdash; meaningfully strengthens the &ldquo;two complementary MDM components in BDC&rdquo; message heading into Q1 2027 GA.</li>
+                </ul>
+
+                <h2 style="margin:28px 0 8px 0;font-size:16px;color:#0f172a;border-bottom:1px solid #e5e7eb;padding-bottom:6px;">4. No Relevant Updates</h2>
+                <ul style="margin:0 0 0 0;padding-left:20px;">
+                  <li style="margin-bottom:6px;"><strong>Profisee</strong> &mdash; No formal Profisee Anywhere GA press release in search results this week; Nov 18 Microsoft Ignite announcement still names &ldquo;generally available December 2026,&rdquo; but no new primary content published Dec 11&ndash;18.</li>
+                  <li style="margin-bottom:6px;"><strong>Inriver</strong> &mdash; Dec 5&ndash;6 and Dec 12&ndash;13 incremental community release notes (Print &amp; Publish, Syndicate HTTP output, Shopify Adapter, Inspire Agent parallel-job throughput) do not materially change the MCP posture that landed with the Dec 2 Winter 2026 release.</li>
+                  <li style="margin-bottom:0;"><strong>Syndigo</strong> &mdash; No new primary blog, press release, or product-page update Dec 10&ndash;18; Dec 9 &ldquo;Frontier Commerce strategy for 2027&rdquo; remains the latest post and was already reported last week.</li>
+                </ul>
+
+                <h2 style="margin:28px 0 8px 0;font-size:16px;color:#0f172a;border-bottom:1px solid #e5e7eb;padding-bottom:6px;">5. Suggested Follow-Up</h2>
+                <ul style="margin:0 0 0 0;padding-left:20px;">
+                  <li style="margin-bottom:6px;">Evaluate whether Stibo's autonomous-agent roadmap should match <strong>Reltio's new &ldquo;agent plan&rdquo; explainability primitive</strong> (visible execution steps + natural-language plan refinement) as a differentiator in NRF 2027 buyer questions on agent trust.</li>
+                  <li style="margin-bottom:6px;">Benchmark Stibo's MCP governance docs against <strong>Pimcore 2026.4's now-public Service User + <code>datahub:read</code> OAuth scope + per-configuration allow-list model</strong> &mdash; Pimcore has moved the open-core enterprise reference point for machine identities on MCP.</li>
+                  <li style="margin-bottom:0;">Consider mirroring <strong>Akeneo's &ldquo;B2A commerce&rdquo; category framing</strong> or explicitly countering it, given that Akeneo is publishing a new governance/agentic-commerce thought-leadership piece almost every two days and is positioning governed product data as the entry ticket.</li>
+                </ul>
+
+                <p style="margin:24px 0 0 0;font-size:12px;color:#64748b;">Scope: Informatica, SAP MDG, Reltio, Profisee, Akeneo, Salsify, Inriver, Pimcore, Syndigo. Sources are publicly available; MCP-adjacent framing used when a source discusses AI agents, semantic access or governed data without naming MCP explicitly.</p>
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+  </body>
+</html>
