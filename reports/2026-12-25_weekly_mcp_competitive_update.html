@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Weekly MCP Competitive Update – December 18, 2026 to December 25, 2026</title>
+  </head>
+  <body style="margin:0;padding:0;background:#f4f5f7;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;color:#1f2937;line-height:1.5;">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#f4f5f7;">
+      <tr>
+        <td align="center" style="padding:24px 12px;">
+          <table role="presentation" width="640" cellpadding="0" cellspacing="0" border="0" style="max-width:640px;width:100%;background:#ffffff;border:1px solid #e5e7eb;border-radius:8px;overflow:hidden;">
+            <tr>
+              <td style="background:#0f172a;padding:20px 24px;color:#ffffff;">
+                <div style="font-size:12px;letter-spacing:0.08em;text-transform:uppercase;color:#94a3b8;">Weekly MCP Competitive Update</div>
+                <div style="font-size:18px;font-weight:600;margin-top:4px;">December 18, 2026 &mdash; December 25, 2026</div>
+              </td>
+            </tr>
+
+            <tr>
+              <td style="padding:24px;">
+                <p style="margin:0 0 16px 0;">Hi Mark,</p>
+                <p style="margin:0 0 16px 0;">Here is this week's concise MCP competitive intelligence update.</p>
+
+                <h2 style="margin:24px 0 8px 0;font-size:16px;color:#0f172a;border-bottom:1px solid #e5e7eb;padding-bottom:6px;">1. Executive Summary</h2>
+                <ul style="margin:0 0 0 0;padding-left:20px;">
+                  <li style="margin-bottom:6px;"><strong>Profisee</strong> opened an explicit <strong>&ldquo;semantic layer for AI&rdquo;</strong> narrative with CDO Malcolm Hawker's five-layer model (definitions &rarr; thesaurus &rarr; taxonomy &rarr; ontology &rarr; knowledge graph) sitting on top of governed master data &mdash; the clearest MCP-adjacent context architecture Profisee has published to date, paired with a Data Hero Summit poll showing only 17% of attendees have agentic AI in production.</li>
+                  <li style="margin-bottom:6px;"><strong>Reltio</strong> published a hands-on &ldquo;manage Reltio configurations like code&rdquo; guide for the Reltio IDE in VS Code and Cursor, showing the AI agent authoring entity types, match rules, LCAs and workflows from Reltio-specific playbooks and reference models, with Git versioning and a mandatory human review step before anything reaches the tenant.</li>
+                  <li style="margin-bottom:6px;"><strong>Salsify</strong> issued its first public confirmation (Dec 16 customer blog) that <strong>outbound MCP integration</strong> &mdash; &ldquo;connect your Salsify data and agents to the other AI tools your team uses&rdquo; &mdash; ships in early 2027 alongside multi-agent orchestration, brand knowledge, Angie personalisation and AutoFix.</li>
+                  <li style="margin-bottom:6px;"><strong>BARC analysts</strong> formalised the <strong>SAP MDG + Reltio co-existence architecture inside SAP BDC</strong> as the reference view, with SAP AI Agent Hub named as the central entry point for discovering, verifying and governing agents, MCP servers and LLMs &mdash; moving the message from SAP marketing into independent analyst commentary.</li>
+                  <li style="margin-bottom:0;">MCP-governance momentum this week is <strong>vendor-authored rather than shipped product</strong>: Profisee adds the semantic layer, Reltio adds a developer control plane, Salsify previews outbound MCP, SAP's architecture is externally endorsed. The story heading into NRF 2027 is now &ldquo;what does each vendor's MCP <em>context</em> look like,&rdquo; not &ldquo;do they have MCP.&rdquo;</li>
+                </ul>
+
+                <h2 style="margin:28px 0 8px 0;font-size:16px;color:#0f172a;border-bottom:1px solid #e5e7eb;padding-bottom:6px;">2. Key Updates This Week</h2>
+
+                <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin:12px 0;border:1px solid #e5e7eb;border-radius:6px;background:#fafafa;">
+                  <tr>
+                    <td style="padding:14px 16px;">
+                      <div style="font-weight:600;color:#0f172a;">Reltio <span style="display:inline-block;margin-left:8px;font-size:11px;font-weight:600;color:#065f46;background:#d1fae5;padding:2px 8px;border-radius:999px;text-transform:uppercase;letter-spacing:0.04em;">New</span></div>
+                      <p style="margin:8px 0 6px 0;"><strong>Summary:</strong> Dec 22, 2026 Reltio Community blog by Snehil Kamal, <em>&ldquo;Manage Reltio Configurations like Code: A Practical Guide to the Reltio IDE.&rdquo;</em> Formally documents the <strong>Reltio IDE extension for VS Code and Cursor</strong> as the place where Reltio configurations (entity types, attributes, match rules, lifecycle actions, workflows, RDM) are authored, versioned in Git, reviewed and deployed. Explicit AI-agent behaviour: the Reltio IDE does not host a model &mdash; it supplies the AI agent in the editor (Cursor or Copilot) with <strong>Reltio-specific playbooks and reference models</strong> so a prompt like &ldquo;Create an Employee entity type with the relevant attributes and a reference attribute to Organization&rdquo; produces the entity type, attributes, reference attribute and relation type as proposals in local files. The guide also calls out a <strong>mandatory human-in-the-loop review step before deployment</strong>, per-workspace customisable playbooks, and an instruction to keep secrets out of the chat. The Dec 19 ai-news.cz writeup of Microsoft Ignite session ODSP2207 (<em>&ldquo;Give AI agents data they can trust&rdquo;</em>) delivered by Reltio's Guhan Sivaji adds a public Ignite-floor framing of Reltio's intelligent data graph + autonomous MDM agents + MCP server as the remedy for fragmented master data under agents.</p>
+                      <p style="margin:0 0 6px 0;"><strong>Why it matters:</strong> Positions the Reltio IDE as a competitive <strong>developer-side MCP surface</strong> that converts governed MDM configuration into an agentic-coding workflow &mdash; parallel to Informatica's Kiro preview and Inriver's three new developer MCP servers, but rooted in Reltio's own configuration model.</p>
+                      <div style="margin-top:6px;font-size:13px;color:#475569;">
+                        <strong>Source:</strong>
+                        <ul style="margin:4px 0 0 0;padding-left:18px;">
+                          <li><a href="https://community.reltio.com/blogs/snehil-kamal/2026/12/22/manage-reltio-configurations-like-code-a-practical-guide-to-the-reltio-ide" style="color:#2563eb;text-decoration:none;">Manage Reltio Configurations like Code: A Practical Guide to the Reltio IDE (Reltio Community, Dec 22, 2026)</a></li>
+                          <li><a href="https://www.ai-news.cz/en/ignite/odsp2207/" style="color:#2563eb;text-decoration:none;">ODSP2207: Give AI agents data they can trust &mdash; Ignite 2026 session recap (AI News CZ, Dec 19, 2026)</a></li>
+                        </ul>
+                      </div>
+                    </td>
+                  </tr>
+                </table>
+
+                <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin:12px 0;border:1px solid #e5e7eb;border-radius:6px;background:#fafafa;">
+                  <tr>
+                    <td style="padding:14px 16px;">
+                      <div style="font-weight:600;color:#0f172a;">Profisee <span style="display:inline-block;margin-left:8px;font-size:11px;font-weight:600;color:#065f46;background:#d1fae5;padding:2px 8px;border-radius:999px;text-transform:uppercase;letter-spacing:0.04em;">New</span></div>
+                      <p style="margin:8px 0 6px 0;"><strong>Summary:</strong> Two net-new long-form blog posts. (1) <strong>Dec 18, 2026 &mdash; CDO Malcolm Hawker: &ldquo;The Semantic Layer for AI: Why Truth Still Needs Meaning.&rdquo;</strong> First time Profisee publicly articulates a formal <strong>five-layer semantic model</strong> &mdash; (1) Definitions, (2) Thesaurus, (3) Taxonomy, (4) Ontology, (5) Knowledge Graph &mdash; sitting on top of master-data golden records and feeding AI agents through retrieval-augmented generation. Explicit stance: &ldquo;Reliable agent output depends on trusted master data and on clear definitions and relationships, and neither works alone.&rdquo; Cites Anthropic's own analytics internals (95% of business-analytics queries automated at ~95% accuracy) to argue that truth + meaning together close the &ldquo;plausible but wrong&rdquo; gap. (2) <strong>Dec 22, 2026 &mdash; Benjamin Bourgeois: &ldquo;The AI Adoption Gap: What 92 Data Hero Summit Attendees Told Us.&rdquo;</strong> Live-poll data from the 2026 Data Hero Summit &mdash; 60% at copilot/chatbot stage, 17% have agentic AI in production, top blocker is business alignment and sponsorship (36%), data quality + governance combined reach 51%. Frames the difference between copilots (human reviews every answer) and agents (which act, so trusted master data becomes a funding prerequisite). MCP-adjacent throughout.</p>
+                      <p style="margin:0 0 6px 0;"><strong>Why it matters:</strong> Profisee is now positioning <strong>semantic layer + MDM as the joint foundation for agentic AI</strong>, in the same narrative slot Informatica, SAP and Reltio are competing for with knowledge graphs, Ontology Manager and intelligent data graph. Strengthens Profisee's buyer-side case for NRF 2027 regardless of whether the long-awaited Profisee Anywhere formal GA press release lands before year-end.</p>
+                      <div style="margin-top:6px;font-size:13px;color:#475569;">
+                        <strong>Source:</strong>
+                        <ul style="margin:4px 0 0 0;padding-left:18px;">
+                          <li><a href="https://profisee.com/blog/semantic-layer-ai/" style="color:#2563eb;text-decoration:none;">The Semantic Layer for AI: Why Truth Still Needs Meaning (Profisee blog, Dec 18, 2026)</a></li>
+                          <li><a href="https://profisee.com/blog/ai-adoption-gap/" style="color:#2563eb;text-decoration:none;">The AI Adoption Gap: What 92 Data Hero Summit Attendees Told Us (Profisee blog, Dec 22, 2026)</a></li>
+                        </ul>
+                      </div>
+                    </td>
+                  </tr>
+                </table>
+
+                <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin:12px 0;border:1px solid #e5e7eb;border-radius:6px;background:#fafafa;">
+                  <tr>
+                    <td style="padding:14px 16px;">
+                      <div style="font-weight:600;color:#0f172a;">SAP MDG <span style="display:inline-block;margin-left:8px;font-size:11px;font-weight:600;color:#1e40af;background:#dbeafe;padding:2px 8px;border-radius:999px;text-transform:uppercase;letter-spacing:0.04em;">Updated</span></div>
+                      <p style="margin:8px 0 6px 0;"><strong>Summary:</strong> Dec 23, 2026 BARC analyst piece by Larissa Baier and Dr. Carsten Bange (<em>&ldquo;SAP TechEd 2026: Business Context and AI Strategy&rdquo;</em>). First substantial independent-analyst commentary on the SAP TechEd 2026 architecture, formally endorsing the <strong>MDG + Reltio co-existence model</strong> inside SAP BDC: SAP MDG addresses governance at the point of data creation (particularly S/4HANA), SAP Reltio complements it with cross-system consolidation and harmonisation and is intended both to consume and to produce data products, with Q1 2027 named as the planned GA date for SAP Reltio data-product capabilities. The piece names <strong>SAP AI Agent Hub (now GA) as the &ldquo;central entry point for discovering, verifying and governing agents, MCP servers and LLMs,&rdquo;</strong> confirming MCP as a first-class object inside SAP's governance plane. Three governance blocks are called out: Agent Gateway (third-party/SAP agents), SAP Enterprise AI Gateway (Q1 2027 GA) for centralised auth/policy/routing/monitoring/usage/audit, and separate SAP-RPT-2 / Knowledge Graph / BDC Ontology Manager components (also Q1 2027). No explicit MCP 2026-07-28 statement.</p>
+                      <p style="margin:0 0 6px 0;"><strong>Why it matters:</strong> Independent analyst validation of SAP's MCP architecture is a meaningful credibility step &mdash; it moves the &ldquo;MDG + Reltio in BDC&rdquo; narrative out of SAP's own marketing and into the external buyer-advice channel ahead of Q1 2027 GA.</p>
+                      <div style="margin-top:6px;font-size:13px;color:#475569;">
+                        <strong>Source:</strong>
+                        <ul style="margin:4px 0 0 0;padding-left:18px;">
+                          <li><a href="https://barc.com/sap-teched-2026-business-context-ai-strategy/" style="color:#2563eb;text-decoration:none;">SAP TechEd 2026: Business Context and AI Strategy (BARC, Dec 23, 2026)</a></li>
+                        </ul>
+                      </div>
+                    </td>
+                  </tr>
+                </table>
+
+                <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin:12px 0;border:1px solid #e5e7eb;border-radius:6px;background:#fafafa;">
+                  <tr>
+                    <td style="padding:14px 16px;">
+                      <div style="font-weight:600;color:#0f172a;">Salsify <span style="display:inline-block;margin-left:8px;font-size:11px;font-weight:600;color:#1e40af;background:#dbeafe;padding:2px 8px;border-radius:999px;text-transform:uppercase;letter-spacing:0.04em;">Updated</span></div>
+                      <p style="margin:8px 0 6px 0;"><strong>Summary:</strong> Dec 16, 2026 Salsify customer blog by Lizzie Davey &mdash; <em>&ldquo;Salsify Product Updates: New AI Features, Smarter Syndication, and What's Coming in 2027.&rdquo;</em> First public written confirmation of Salsify's <strong>early-2027 MCP roadmap</strong> as an outbound/connective capability: &ldquo;<strong>MCP integration: Connect your Salsify data and agents to the other AI tools your team uses.</strong>&rdquo; Pairs it with (a) <strong>multi-agent orchestration inside Salsify</strong> (&ldquo;Build a team of AI agents inside Salsify, each with its own job&rdquo;), (b) <strong>brand knowledge</strong> (upload brand guidelines, tone of voice, values and shopper profiles that Agents, Angie and Intelligence Suite all follow), (c) <strong>Angie personalisation + memory</strong>, and (d) <strong>AutoFix</strong> for retailer-schema change detection. 2026 metrics: ~6M Intelligence Suite tasks completed; Angie interactions grew 132% Q2&rarr;Q3; Angie now handles &gt;90% of mapping. Angie AutoMap is live for all customers today.</p>
+                      <p style="margin:0 0 6px 0;"><strong>Why it matters:</strong> Clarifies that Salsify's existing <strong>inbound</strong> MCP (customer agents reach Salsify data via <code>app.salsify.com/mcp</code>) will be joined by an <strong>outbound</strong> MCP posture in early 2027, closing a visible gap vs. Syndigo, Informatica, Reltio and Pimcore. Salsify also now explicitly names a multi-agent product direction, positioning it closer to Reltio Autonomous Agents and Pimcore Agent.</p>
+                      <div style="margin-top:6px;font-size:13px;color:#475569;">
+                        <strong>Source:</strong>
+                        <ul style="margin:4px 0 0 0;padding-left:18px;">
+                          <li><a href="https://www.salsify.com/customer-blog/whats-coming-in-2027" style="color:#2563eb;text-decoration:none;">Salsify Product Updates: New AI Features, Smarter Syndication, and What's Coming in 2027 (Salsify customer blog, Dec 16, 2026)</a></li>
+                        </ul>
+                      </div>
+                    </td>
+                  </tr>
+                </table>
+
+                <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin:12px 0;border:1px solid #e5e7eb;border-radius:6px;background:#fafafa;">
+                  <tr>
+                    <td style="padding:14px 16px;">
+                      <div style="font-weight:600;color:#0f172a;">Informatica <span style="display:inline-block;margin-left:8px;font-size:11px;font-weight:600;color:#1e40af;background:#dbeafe;padding:2px 8px;border-radius:999px;text-transform:uppercase;letter-spacing:0.04em;">Updated</span></div>
+                      <p style="margin:8px 0 6px 0;"><strong>Summary:</strong> Second trade-press wave for the Nov 30 AWS re:Invent announcements. Dec 22 <strong>ERP Today</strong> piece (<em>&ldquo;Informatica Expands AI Agents' Access to Governed Data on AWS&rdquo;</em>) treats the AWS Quick plugin + expanded MCP servers (AgentCore, Agent Registry, Quick) + Kiro preview as the ERP-side story, and explicitly flags the open question of <strong>how a person's access rights carry through an MCP request</strong> &mdash; the first external critical read on Informatica's MCP identity model. Dec 22 <strong>Dataquest India</strong> (<em>&ldquo;Informatica launches India data delivery point on AWS&rdquo;</em>) frames the India POD GA around BFSI data-residency + MCP-governed agentic AI, naming &ldquo;more than 20 MCP servers integrated with AWS through Amazon Bedrock AgentCore and AWS Quick.&rdquo; Companion social activity through the week (Dec 18 &ldquo;93% of organisations plan to implement AI agents within two years&rdquo; e-book; Dec 21 supply-chain-AI e-book; Dec 23 G2 Winter 2027 MDM Leader badges) keeps the &ldquo;trusted data for agents&rdquo; drumbeat. No new primary Informatica blog Dec 19&ndash;25.</p>
+                      <p style="margin:0 0 6px 0;"><strong>Why it matters:</strong> External reviewer is starting to question how an MCP request carries a user's identity &mdash; a signal that NRF 2027 buyer questions will push harder on per-user authorisation than on protocol support, which strengthens the case for the Informatica Trust/Gov Gateway + identity integrations already documented.</p>
+                      <div style="margin-top:6px;font-size:13px;color:#475569;">
+                        <strong>Source:</strong>
+                        <ul style="margin:4px 0 0 0;padding-left:18px;">
+                          <li><a href="https://erp.today/informatica-expands-ai-agents-access-to-governed-data-on-aws/" style="color:#2563eb;text-decoration:none;">Informatica Expands AI Agents' Access to Governed Data on AWS (ERP Today, Dec 22, 2026)</a></li>
+                          <li><a href="https://www.dqindia.com/data-and-ai/informatica-india-point-of-delivery-aws-data-residency-12920681" style="color:#2563eb;text-decoration:none;">Informatica launches India data delivery point on AWS to address data residency needs (Dataquest India, Dec 22, 2026)</a></li>
+                        </ul>
+                      </div>
+                    </td>
+                  </tr>
+                </table>
+
+                <h2 style="margin:28px 0 8px 0;font-size:16px;color:#0f172a;border-bottom:1px solid #e5e7eb;padding-bottom:6px;">3. Notable Patterns</h2>
+                <ul style="margin:0 0 0 0;padding-left:20px;">
+                  <li style="margin-bottom:6px;"><strong>&ldquo;Semantic layer under the MCP&rdquo; is becoming the shared vocabulary.</strong> Profisee's Dec 18 five-layer model (definitions &rarr; thesaurus &rarr; taxonomy &rarr; ontology &rarr; knowledge graph) over MDM golden records now sits alongside Informatica's AI-Ready Data Intelligence scorecard, SAP's Knowledge Graph + BDC Ontology Manager, Reltio's intelligent data graph and Akeneo's Adaptive Data Model + harness &mdash; vendors are converging on &ldquo;truth + meaning&rdquo; rather than &ldquo;MCP + MDM&rdquo; as the next-level sell.</li>
+                  <li style="margin-bottom:6px;"><strong>Developer-side MCP surfaces continue to proliferate.</strong> Reltio's Dec 22 &ldquo;configurations as code&rdquo; guide for the Reltio IDE (Cursor + VS Code + Git + playbooks) joins Inriver's three new developer MCP servers (Knowledge Base / Remoting / IIF, Dec 2), Informatica's Kiro Agentic Data Engineering Plugin preview (Nov 30), and Pimcore's AI Guidepost &mdash; making MCP an IDE productivity surface for implementers in parallel with the end-user agent surface.</li>
+                  <li style="margin-bottom:0;"><strong>Analyst and trade-press validation is replacing vendor-side announcements as the week's center of gravity.</strong> BARC on SAP (Dec 23), ERP Today on Informatica (Dec 22), DQ India on Informatica (Dec 22), AI News CZ on Reltio's Ignite session (Dec 19) &mdash; in a traditionally quiet holiday week, the MCP-governance story is now being carried by third parties rather than by vendor newsrooms.</li>
+                </ul>
+
+                <h2 style="margin:28px 0 8px 0;font-size:16px;color:#0f172a;border-bottom:1px solid #e5e7eb;padding-bottom:6px;">4. No Relevant Updates</h2>
+                <ul style="margin:0 0 0 0;padding-left:20px;">
+                  <li style="margin-bottom:6px;"><strong>Akeneo</strong> &mdash; French-language localisations of the Dec 11 and Dec 18 governance blogs (last-updated Dec 22 and Dec 23 respectively) only; no net-new English or thought-leadership content Dec 19&ndash;25.</li>
+                  <li style="margin-bottom:6px;"><strong>Inriver</strong> &mdash; Dec 19&ndash;20 release notes (published Dec 21; Language Roles assignable at Role level, extension-triggered permission refresh, workflow workspace-context fix, Excel export string-integrity fix) and Dec 12&ndash;13 Inspire Agent parallel-job throughput; both are incremental platform hygiene, not MCP/agent deltas on top of the Dec 2 Winter 2026 release.</li>
+                  <li style="margin-bottom:6px;"><strong>Pimcore</strong> &mdash; No new blog since Dec 16 &ldquo;Platform Version 2026.4&rdquo; launch post; 2026.4.1 still in-progress per the public changelog as of Dec 12 (3 security fixes + 1 Studio Backend security fix in progress). No Agent Bundle or MCP delta Dec 19&ndash;25.</li>
+                  <li style="margin-bottom:6px;"><strong>Syndigo</strong> &mdash; No new primary product/MCP content Dec 19&ndash;25; most recent post is Dec 16 &ldquo;Where Product Data Breaks&rdquo; (Syndigo 101 series).</li>
+                  <li style="margin-bottom:0;"><strong>Profisee Anywhere formal GA</strong> &mdash; still no dedicated GA press release as of Dec 25; Nov 18 Microsoft Ignite statement of &ldquo;generally available December 2026&rdquo; remains the latest primary source.</li>
+                </ul>
+
+                <h2 style="margin:28px 0 8px 0;font-size:16px;color:#0f172a;border-bottom:1px solid #e5e7eb;padding-bottom:6px;">5. Suggested Follow-Up</h2>
+                <ul style="margin:0 0 0 0;padding-left:20px;">
+                  <li style="margin-bottom:6px;">Benchmark Stibo's <strong>AI-ready-data narrative</strong> against Profisee's new five-layer semantic model (Dec 18) &mdash; specifically whether Stibo's materials should name the sequence &ldquo;definitions &rarr; thesaurus &rarr; taxonomy &rarr; ontology &rarr; knowledge graph&rdquo; over governed master data, which Profisee has now anchored publicly.</li>
+                  <li style="margin-bottom:6px;">Evaluate whether Stibo should match <strong>Reltio's &ldquo;configurations as code&rdquo; developer MCP posture</strong> (Reltio IDE in Cursor + VS Code + Git + playbooks + reference models) or counter it with a different implementer story heading into NRF 2027.</li>
+                  <li style="margin-bottom:0;">Track Salsify's <strong>outbound MCP integration</strong> closely from early January 2027 onward &mdash; this is the first commitment from a tracked vendor to let its own agents reach <em>out</em> to third-party AI tools through MCP, rather than only exposing data <em>into</em> MCP, and it will shape how competitive the &ldquo;Stibo data in any agent&rdquo; messaging needs to be by Q2 2027.</li>
+                </ul>
+
+                <p style="margin:24px 0 0 0;font-size:12px;color:#64748b;">Scope: Informatica, SAP MDG, Reltio, Profisee, Akeneo, Salsify, Inriver, Pimcore, Syndigo. Sources are publicly available; MCP-adjacent framing used when a source discusses AI agents, semantic access or governed data without naming MCP explicitly.</p>
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+  </body>
+</html>
