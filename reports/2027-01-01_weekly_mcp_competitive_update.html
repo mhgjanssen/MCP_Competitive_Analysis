@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Weekly MCP Competitive Update – December 25, 2026 to January 1, 2027</title>
+  </head>
+  <body style="margin:0;padding:0;background:#f4f5f7;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;color:#1f2937;line-height:1.5;">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#f4f5f7;">
+      <tr>
+        <td align="center" style="padding:24px 12px;">
+          <table role="presentation" width="640" cellpadding="0" cellspacing="0" border="0" style="max-width:640px;width:100%;background:#ffffff;border:1px solid #e5e7eb;border-radius:8px;overflow:hidden;">
+            <tr>
+              <td style="background:#0f172a;padding:20px 24px;color:#ffffff;">
+                <div style="font-size:12px;letter-spacing:0.08em;text-transform:uppercase;color:#94a3b8;">Weekly MCP Competitive Update</div>
+                <div style="font-size:18px;font-weight:600;margin-top:4px;">December 25, 2026 &mdash; January 1, 2027</div>
+              </td>
+            </tr>
+
+            <tr>
+              <td style="padding:24px;">
+                <p style="margin:0 0 16px 0;">Hi Mark,</p>
+                <p style="margin:0 0 16px 0;">Here is this week's concise MCP competitive intelligence update. The week between Christmas and New Year was, as expected, a quiet one &mdash; most movement came from post-TechEd non-English trade-press pickup for SAP, a third-party Datawiza SAP MCP Server / Agent Gateway validating the SAP ecosystem before SAP's own Enterprise AI Gateway GA, and small platform-hygiene releases from Inriver and Pimcore. Profisee Anywhere's formal GA press release has still not shipped as of January 1.</p>
+
+                <h2 style="margin:24px 0 8px 0;font-size:16px;color:#0f172a;border-bottom:1px solid #e5e7eb;padding-bottom:6px;">1. Executive Summary</h2>
+                <ul style="margin:0 0 0 0;padding-left:20px;">
+                  <li style="margin-bottom:6px;"><strong>SAP MDG / BDC</strong> gets its first wave of <strong>non-English trade-press validation</strong> of the SAP Enterprise AI Gateway + BDC Ontology Manager + SAP Reltio + Iceberg/Dremio architecture (Portal ERP France Dec 29, Portal ERP Germany Dec 30), plus a Dec 29 SAP Community deep-dive formalising the SAP Business AI Platform (BAIP) pattern with MCP + A2A as the interoperability standard for non-SAP systems and third-party agents.</li>
+                  <li style="margin-bottom:6px;"><strong>Datawiza</strong> launches a commercial <strong>SAP MCP Server + Agent Gateway</strong> (SAP Insider, Dec 29). Third-party MCP servers for SAP are now reaching the market <strong>ahead of</strong> SAP's own Enterprise AI Gateway Q1 2027 GA &mdash; a sign that the SAP MCP ecosystem is forming without waiting for SAP's control plane.</li>
+                  <li style="margin-bottom:6px;"><strong>Profisee Anywhere</strong> formal GA press release <strong>still has not shipped</strong> as of January 1, 2027. The Nov 18 Microsoft Ignite statement of &ldquo;generally available December 2026&rdquo; remains the latest primary source; Profisee's news page confirms it.</li>
+                  <li style="margin-bottom:6px;"><strong>Inriver</strong> Dec 26&ndash;27 release (published Dec 29) retires the <strong>Linear Workflow Builder</strong> in favour of the Visual Workflow Builder as the only option for new workflows. Housekeeping around the Winter 2026 governed-workflow story; no MCP/Agent delta.</li>
+                  <li style="margin-bottom:0;"><strong>Pimcore 2026.4.1</strong> is still in flight: Dec 28&ndash;29 PRs opened against the milestone continue to harden the Twig sandbox and workflow notifications, but 2026.4.1 has not been tagged and no Agent Bundle / MCP feature changes are in the pipeline for it.</li>
+                </ul>
+
+                <h2 style="margin:28px 0 8px 0;font-size:16px;color:#0f172a;border-bottom:1px solid #e5e7eb;padding-bottom:6px;">2. Key Updates This Week</h2>
+
+                <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin:12px 0;border:1px solid #e5e7eb;border-radius:6px;background:#fafafa;">
+                  <tr>
+                    <td style="padding:14px 16px;">
+                      <div style="font-weight:600;color:#0f172a;">SAP MDG <span style="display:inline-block;margin-left:8px;font-size:11px;font-weight:600;color:#1e3a8a;background:#dbeafe;padding:2px 8px;border-radius:999px;text-transform:uppercase;letter-spacing:0.04em;">Updated</span></div>
+                      <p style="margin:8px 0 6px 0;"><strong>Summary:</strong> Three post-TechEd validation pieces landed in the reporting window. (1) <strong>Dec 29 &mdash; Portal ERP France</strong> (&ldquo;SAP pr&eacute;pare une passerelle commune pour contr&ocirc;ler les agents d'IA connect&eacute;s &agrave; son ERP&rdquo;) formalises the external-analyst framing of SAP Enterprise AI Gateway (Q1 2027 GA &mdash; auth, policy, spend, audit trail for agents/models/apps), SAP Knowledge Graph + BDC Ontology Manager (beta Q1 2027), and names Reltio / Dremio / Prior Labs as the 2026 acquisitions underpinning it. Explicitly calls out <strong>MCP (tool access) and A2A (agent-to-agent)</strong> as the open-standard layer under the plan. (2) <strong>Dec 30 &mdash; Portal ERP Germany</strong> (&ldquo;SAP &ouml;ffnet die Business Data Cloud f&uuml;r Apache Iceberg und bindet Dremio sowie Reltio ein&rdquo;) gives the parallel German-language cut &mdash; BDC Iceberg + Polaris universal catalog + BDC Connect + SAP Reltio + BDC Ontology Manager &mdash; all positioned as preconditions for agents that &ldquo;act autonomously with more control over data.&rdquo; (3) <strong>Dec 29 &mdash; SAP Community &ldquo;Architecting the Agentic Enterprise with SAP Business AI Platform (BAIP)&rdquo;</strong> formalises the BAIP pattern: agents reach SAP and non-SAP systems <em>&ldquo;via open standards &mdash; specifically the Model Context Protocol (MCP), the Agent-to-Agent (A2A) protocol &mdash; so third-party AI agents can participate securely in end-to-end workflows without duplicating data.&rdquo;</em> Additionally, <strong>Datawiza's Dec 29 SAP Insider profile</strong> introduces a commercial <strong>SAP MCP Server + Agent Gateway</strong> pairing &mdash; identity check at Entra/Okta/Ping, read-only by default, field-level hiding of sensitive OData fields, per-user vs. shared service account identity mapping into SAP, audit log keyed to SAP's own log IDs. The first third-party SAP MCP + gateway combination to reach market ahead of SAP's own Enterprise AI Gateway GA in Q1 2027.</p>
+                      <p style="margin:0 0 6px 0;"><strong>Why it matters:</strong> External validation is now following two tracks &mdash; independent analysts translating the architecture (BARC Dec 23, Portal ERP Dec 29/30), and the partner ecosystem starting to <strong>ship its own MCP servers and gateways for SAP before SAP ships its own control plane</strong>. Both are signals that SAP's agent architecture is crystallising into a real buying conversation ahead of Q1 2027.</p>
+                      <div style="margin-top:6px;font-size:13px;color:#475569;">
+                        <strong>Source:</strong>
+                        <ul style="margin:4px 0 0 0;padding-left:18px;">
+                          <li><a href="https://portalerp.com/fr/actualites/sap-prepare-une-passerelle-commune-pour-controler-les-agents-d-ia-connectes-a-son-erp" style="color:#2563eb;text-decoration:none;">SAP pr&eacute;pare une passerelle commune pour contr&ocirc;ler les agents d'IA connect&eacute;s &agrave; son ERP (Portal ERP France, Dec 29, 2026)</a></li>
+                          <li><a href="https://portalerp.com/de/nachrichten/sap-oeffnet-die-business-data-cloud-fuer-apache-iceberg-und-bindet-dremio-sowie-reltio-ein" style="color:#2563eb;text-decoration:none;">SAP &ouml;ffnet die Business Data Cloud f&uuml;r Apache Iceberg und bindet Dremio sowie Reltio ein (Portal ERP Germany, Dec 30, 2026)</a></li>
+                          <li><a href="https://community.sap.com/t5/technology-blog-posts-by-members/architecting-the-agentic-enterprise-with-sap-business-ai-platform-baip-sap/ba-p/14548840" style="color:#2563eb;text-decoration:none;">Architecting the Agentic Enterprise with SAP Business AI Platform (BAIP) (SAP Community, Dec 29, 2026)</a></li>
+                          <li><a href="https://sapinsider.org/map/datawiza-connects-ai-agents-to-sap/" style="color:#2563eb;text-decoration:none;">Connect AI Agents to SAP With Access Controls &mdash; Datawiza (SAP Insider, Dec 29, 2026)</a></li>
+                        </ul>
+                      </div>
+                    </td>
+                  </tr>
+                </table>
+
+                <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin:12px 0;border:1px solid #e5e7eb;border-radius:6px;background:#fafafa;">
+                  <tr>
+                    <td style="padding:14px 16px;">
+                      <div style="font-weight:600;color:#0f172a;">Inriver <span style="display:inline-block;margin-left:8px;font-size:11px;font-weight:600;color:#1e3a8a;background:#dbeafe;padding:2px 8px;border-radius:999px;text-transform:uppercase;letter-spacing:0.04em;">Updated</span></div>
+                      <p style="margin:8px 0 6px 0;"><strong>Summary:</strong> Dec 26&ndash;27 release notes, published Dec 29, 2026. The <strong>Linear Workflow Builder option is removed</strong> &mdash; only the Visual Workflow Builder is now available when creating a new workflow, consolidating the governed-workflow story introduced with the Spring 2026 visual workflow builder and the Winter 2026 Inspire Review Agent. Workflow read-only mode now lets users expand and collapse user-assignment items to view full rich-text instructions. Bug fixes include a language fallback so Portal displays field names correctly when a selected language is removed, and a fix so saving an entity no longer clears hidden field values. No MCP or Inspire Agent feature changes this cycle.</p>
+                      <p style="margin:0 0 6px 0;"><strong>Why it matters:</strong> Rail-straightening, not a new MCP or Agent delta &mdash; but by retiring the Linear builder Inriver closes one of two workflow authoring paths and commits fully to Visual Workflow Builder as the single substrate for Winter 2026 governed AI workflows (Review Agent, agentic critique loop, Inspire).</p>
+                      <div style="margin-top:6px;font-size:13px;color:#475569;">
+                        <strong>Source:</strong>
+                        <ul style="margin:4px 0 0 0;padding-left:18px;">
+                          <li><a href="https://community.inriver.com/hc/en-us/articles/32904342056220-Release-notes-Dec-26th-Dec-27th-2026" style="color:#2563eb;text-decoration:none;">Release notes: Dec 26th &ndash; Dec 27th, 2026 (Inriver Community, Dec 29, 2026)</a></li>
+                        </ul>
+                      </div>
+                    </td>
+                  </tr>
+                </table>
+
+                <h2 style="margin:28px 0 8px 0;font-size:16px;color:#0f172a;border-bottom:1px solid #e5e7eb;padding-bottom:6px;">3. Notable Patterns</h2>
+                <ul style="margin:0;padding-left:20px;">
+                  <li style="margin-bottom:6px;"><strong>SAP's MCP ecosystem is now forming ahead of SAP's own control plane.</strong> Datawiza's Dec 29 commercial SAP MCP Server + Agent Gateway is the first third-party MCP + gateway combination to reach market for SAP, and it lands 3+ months before SAP's own Enterprise AI Gateway Q1 2027 GA. Expect more partner-built SAP MCP servers / gateways to publish in January ahead of NRF-adjacent investor conversations.</li>
+                  <li style="margin-bottom:6px;"><strong>Post-TechEd validation has moved into non-English trade press.</strong> Portal ERP France (Dec 29) and Portal ERP Germany (Dec 30), both independent EU trade outlets, now carry the &ldquo;SAP Enterprise AI Gateway + BDC Ontology Manager + Reltio + Iceberg/Dremio&rdquo; architecture in local-language form. This is the stage at which a vendor architecture becomes a buyer-level conversation in non-English-speaking markets.</li>
+                  <li style="margin-bottom:0;"><strong>The holiday-week &ldquo;agentic PXM&rdquo; silence is itself a signal heading into NRF 2027 (Jan 10&ndash;12).</strong> Akeneo, Salsify, Syndigo and Pimcore are all confirmed NRF 2027 exhibitors (Syndigo booth #4138 with two Big Ideas stage sessions including the 7-Eleven &times; Microsoft demo; Akeneo booth #5463 with Agentic Ziggy demos). The quiet week between Christmas and NRF means PXM-vendor messaging will front-load into the week of Jan 4&ndash;9 &mdash; worth watching closely.</li>
+                </ul>
+
+                <h2 style="margin:28px 0 8px 0;font-size:16px;color:#0f172a;border-bottom:1px solid #e5e7eb;padding-bottom:6px;">4. No Relevant Updates</h2>
+                <ul style="margin:0;padding-left:20px;">
+                  <li style="margin-bottom:6px;"><strong>Informatica</strong> &mdash; No new primary blog in the reporting window. Dec 22 ERP Today + Dec 22 Dataquest India trade-press (AWS re:Invent + India POD) already captured in last week's report; no Jan 1 update.</li>
+                  <li style="margin-bottom:6px;"><strong>Reltio</strong> &mdash; Bi-weekly release pause Dec 25 &ndash; Jan 1 (release cadence calendar). 2026.2.4.0 is scheduled for DEV/TEST on Jan 8, 2027 and PRD on Jan 15. First Reltio Community Show of 2027 planned for mid-January. No new community blog Dec 26 &ndash; Jan 1.</li>
+                  <li style="margin-bottom:6px;"><strong>Profisee</strong> &mdash; <strong>Profisee Anywhere formal GA press release still not shipped as of Jan 1, 2027</strong>; Profisee news page last-updated entry remains Nov 18, 2026 Microsoft Ignite. Nov 18 statement of &ldquo;generally available December 2026&rdquo; has now been overtaken by the calendar.</li>
+                  <li style="margin-bottom:6px;"><strong>Akeneo</strong> &mdash; No new English-language blog or press release Dec 26 &ndash; Jan 1. NRF 2027 landing page (booth #5463, Agentic Ziggy demo + claw machine) live but unchanged since late October.</li>
+                  <li style="margin-bottom:6px;"><strong>Salsify</strong> &mdash; No new content Dec 26 &ndash; Jan 1. Dec 16 &ldquo;What's Coming in 2027&rdquo; customer blog (outbound MCP integration + multi-agent orchestration + Brand Knowledge + Angie personalisation + AutoFix) remains the anchor.</li>
+                  <li style="margin-bottom:6px;"><strong>Syndigo</strong> &mdash; No new primary content Dec 26 &ndash; Jan 1. Dec 9 &ldquo;Frontier Commerce strategy for 2027&rdquo; blog + Dec 2 Microsoft Copilot MCP live-demo recap still the most recent.</li>
+                  <li style="margin-bottom:0;"><strong>Pimcore</strong> &mdash; Pimcore 2026.4.1 <strong>still in flight</strong> (changelog issue #927 reports 0/26 tasks completed). Dec 28 PR #19894 (workflow NotificationEmailService deprecation), Dec 29 PRs #19902/#19903 (asset-move bugfixes) opened against the 2026.4.1 milestone. No Agent Bundle / MCP feature changes in 2026.4.1; no new Pimcore blog post since Dec 16 2026.4 launch.</li>
+                </ul>
+
+                <h2 style="margin:28px 0 8px 0;font-size:16px;color:#0f172a;border-bottom:1px solid #e5e7eb;padding-bottom:6px;">5. Suggested Follow-Up</h2>
+                <ul style="margin:0;padding-left:20px;">
+                  <li style="margin-bottom:6px;"><strong>Track third-party SAP MCP servers and gateways emerging ahead of SAP Enterprise AI Gateway GA.</strong> Datawiza is the first (Dec 29); watch for more partners (especially Microsoft Entra, Okta, Ping Identity aligned) to announce in January before Q1 2027 SAP GA. This changes the shape of Stibo's conversation with joint SAP customers &mdash; the partner ecosystem, not SAP itself, may define the first operational MCP + identity model for SAP.</li>
+                  <li style="margin-bottom:6px;"><strong>Expect a Profisee Anywhere GA press release between now and NRF 2027.</strong> Profisee has missed its own stated December 2026 window by one day; a January catch-up press release is likely. If it lands as a simple calendar slip it is a minor update; if it ships with Microsoft quotes or a Purview-retirement narrative it is a bigger signal.</li>
+                  <li style="margin-bottom:0;"><strong>Front-load NRF 2027 monitoring (week of Jan 4&ndash;9).</strong> The holiday-quiet period is ending and Akeneo (Agentic Ziggy live demos), Salsify (Angie + early-2027 outbound MCP preview), Syndigo (7-Eleven &times; Microsoft Foundry demo + Big Ideas sessions) and Pimcore (NRF exhibitor) are all scheduled to surface new NRF-specific content in that window. That's likely where the first material MCP / agentic-PXM deltas of 2027 will appear.</li>
+                </ul>
+
+                <p style="margin:24px 0 0 0;font-size:12px;color:#64748b;font-style:italic;">Scope: Informatica, SAP MDG, Reltio, Profisee, Akeneo, Salsify, Inriver, Pimcore, Syndigo. Sources are publicly available; &ldquo;MCP-adjacent&rdquo; wording used when a source discusses AI agents, semantic access, or governed data access without explicitly naming MCP.</p>
+              </td>
+            </tr>
+          </table>
+          <div style="font-size:11px;color:#94a3b8;margin-top:12px;">To: mjan@stibosystems.com</div>
+        </td>
+      </tr>
+    </table>
+  </body>
+</html>
